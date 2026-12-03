@@ -1,0 +1,5 @@
+accelerate
+peft
+sentencepiece
+transformers
+trl
