@@ -1,0 +1,1661 @@
+[02:11:58-04/12/26]
+Executing python script
+{0: 'You classify a pair of sentences from the PAWS paraphrase dataset.\n            Decide whether the two sentences mean the same thing.\n            (A) Not a paraphrase: the sentences have different meanings.\n            (B) Paraphrase: the sentences have the same meaning.\n            Reply with only A or B.Here are some examples of inputs and outputs:\nInput: Sentence 1: 1 January 2012 , the district population was 89,500 , of which 22.8 % is rural and 77.2 % is urban population .\nSentence 2: On 1 January 2012 , the district population was 89,500 , of which 22.8 % were urban and 77.2 % rural population .\nAnswer: A\nInput: Sentence 1: In 1690 , Louis Louis Rudolph married Christine Louise in Aurich , daughter of Albert Ernest I , Prince of Oettingen , who had the following children who reached adulthood :\nSentence 2: Louis Rudolph married Christine Louise , daughter of Albert Ernest I , Prince of Oettingen , at Aurich in 1690 . They had the following children who reached adulthood :\nAnswer: B\n'}
+{0: 'You classify a pair of sentences from the PAWS paraphrase dataset.\n            Decide whether the two sentences mean the same thing.\n            (A) Not a paraphrase: the sentences have different meanings.\n            (B) Paraphrase: the sentences have the same meaning.\n            Reply with only A or B.Here are some examples of inputs and outputs:\nInput: Sentence 1: 1 January 2012 , the district population was 89,500 , of which 22.8 % is rural and 77.2 % is urban population .\nSentence 2: On 1 January 2012 , the district population was 89,500 , of which 22.8 % were urban and 77.2 % rural population .\nAnswer: A\nInput: Sentence 1: In 1690 , Louis Louis Rudolph married Christine Louise in Aurich , daughter of Albert Ernest I , Prince of Oettingen , who had the following children who reached adulthood :\nSentence 2: Louis Rudolph married Christine Louise , daughter of Albert Ernest I , Prince of Oettingen , at Aurich in 1690 . They had the following children who reached adulthood :\nAnswer: B\n', 1: 'You classify a pair of sentences from the PAWS paraphrase dataset.\n            Decide whether the two sentences mean the same thing.\n            (A) Not a paraphrase: the sentences have different meanings.\n            (B) Paraphrase: the sentences have the same meaning.\n            Reply with only A or B.Here are some examples of inputs and outputs:\nInput: Sentence 1: This way , assertions can be evaluated as a framework feature with the method Debug.Assert , which is only provided when the DEBUG constant is defined .\nSentence 2: This allows assertions to be provided with the Debug.Assert method as a framework feature , which is only evaluated when the DEBUG - Constant is defined .\nAnswer: A\nInput: Sentence 1: The NBA season 1988 -- 89 was the 43rd season of the National Basketball Association .\nSentence 2: The 1988 season -- 89 National Basketball Association was the 43rd NBA season .\nAnswer: B\n'}
+{0: 'You classify a pair of sentences from the PAWS paraphrase dataset.\n            Decide whether the two sentences mean the same thing.\n            (A) Not a paraphrase: the sentences have different meanings.\n            (B) Paraphrase: the sentences have the same meaning.\n            Reply with only A or B.Here are some examples of inputs and outputs:\nInput: Sentence 1: 1 January 2012 , the district population was 89,500 , of which 22.8 % is rural and 77.2 % is urban population .\nSentence 2: On 1 January 2012 , the district population was 89,500 , of which 22.8 % were urban and 77.2 % rural population .\nAnswer: A\nInput: Sentence 1: In 1690 , Louis Louis Rudolph married Christine Louise in Aurich , daughter of Albert Ernest I , Prince of Oettingen , who had the following children who reached adulthood :\nSentence 2: Louis Rudolph married Christine Louise , daughter of Albert Ernest I , Prince of Oettingen , at Aurich in 1690 . They had the following children who reached adulthood :\nAnswer: B\n', 1: 'You classify a pair of sentences from the PAWS paraphrase dataset.\n            Decide whether the two sentences mean the same thing.\n            (A) Not a paraphrase: the sentences have different meanings.\n            (B) Paraphrase: the sentences have the same meaning.\n            Reply with only A or B.Here are some examples of inputs and outputs:\nInput: Sentence 1: This way , assertions can be evaluated as a framework feature with the method Debug.Assert , which is only provided when the DEBUG constant is defined .\nSentence 2: This allows assertions to be provided with the Debug.Assert method as a framework feature , which is only evaluated when the DEBUG - Constant is defined .\nAnswer: A\nInput: Sentence 1: The NBA season 1988 -- 89 was the 43rd season of the National Basketball Association .\nSentence 2: The 1988 season -- 89 National Basketball Association was the 43rd NBA season .\nAnswer: B\n', 2: "You classify a pair of sentences from the PAWS paraphrase dataset.\n            Decide whether the two sentences mean the same thing.\n            (A) Not a paraphrase: the sentences have different meanings.\n            (B) Paraphrase: the sentences have the same meaning.\n            Reply with only A or B.Here are some examples of inputs and outputs:\nInput: Sentence 1: `` Symphonic Poem '' had some details and nuances tweaked , and was used as the entire second act like it had been at Symphonic Legends .\nSentence 2: `` Symphonic Poem '' had used some details and nuances and was adapted like the entire second act as it had been at Symphonic Legends .\nAnswer: A\nInput: Sentence 1: Mike Monroney was challenged by A.S. Thomas in the Democratic Prefix in 1950 .\nSentence 2: Mike Monroney was challenged in the Democratic primary by A.S. Thomas in 1950 .\nAnswer: B\n"}
+{0: 'You classify a pair of sentences from the PAWS paraphrase dataset.\n            Decide whether the two sentences mean the same thing.\n            (A) Not a paraphrase: the sentences have different meanings.\n            (B) Paraphrase: the sentences have the same meaning.\n            Reply with only A or B.Here are some examples of inputs and outputs:\nInput: Sentence 1: 1 January 2012 , the district population was 89,500 , of which 22.8 % is rural and 77.2 % is urban population .\nSentence 2: On 1 January 2012 , the district population was 89,500 , of which 22.8 % were urban and 77.2 % rural population .\nAnswer: A\nInput: Sentence 1: In 1690 , Louis Louis Rudolph married Christine Louise in Aurich , daughter of Albert Ernest I , Prince of Oettingen , who had the following children who reached adulthood :\nSentence 2: Louis Rudolph married Christine Louise , daughter of Albert Ernest I , Prince of Oettingen , at Aurich in 1690 . They had the following children who reached adulthood :\nAnswer: B\n', 1: 'You classify a pair of sentences from the PAWS paraphrase dataset.\n            Decide whether the two sentences mean the same thing.\n            (A) Not a paraphrase: the sentences have different meanings.\n            (B) Paraphrase: the sentences have the same meaning.\n            Reply with only A or B.Here are some examples of inputs and outputs:\nInput: Sentence 1: This way , assertions can be evaluated as a framework feature with the method Debug.Assert , which is only provided when the DEBUG constant is defined .\nSentence 2: This allows assertions to be provided with the Debug.Assert method as a framework feature , which is only evaluated when the DEBUG - Constant is defined .\nAnswer: A\nInput: Sentence 1: The NBA season 1988 -- 89 was the 43rd season of the National Basketball Association .\nSentence 2: The 1988 season -- 89 National Basketball Association was the 43rd NBA season .\nAnswer: B\n', 2: "You classify a pair of sentences from the PAWS paraphrase dataset.\n            Decide whether the two sentences mean the same thing.\n            (A) Not a paraphrase: the sentences have different meanings.\n            (B) Paraphrase: the sentences have the same meaning.\n            Reply with only A or B.Here are some examples of inputs and outputs:\nInput: Sentence 1: `` Symphonic Poem '' had some details and nuances tweaked , and was used as the entire second act like it had been at Symphonic Legends .\nSentence 2: `` Symphonic Poem '' had used some details and nuances and was adapted like the entire second act as it had been at Symphonic Legends .\nAnswer: A\nInput: Sentence 1: Mike Monroney was challenged by A.S. Thomas in the Democratic Prefix in 1950 .\nSentence 2: Mike Monroney was challenged in the Democratic primary by A.S. Thomas in 1950 .\nAnswer: B\n", 3: 'You classify a pair of sentences from the PAWS paraphrase dataset.\n            Decide whether the two sentences mean the same thing.\n            (A) Not a paraphrase: the sentences have different meanings.\n            (B) Paraphrase: the sentences have the same meaning.\n            Reply with only A or B.Here are some examples of inputs and outputs:\nInput: Sentence 1: Two bridges cross the river to Pental Island , on Swan Hill in the west , and Fish Point Road in the Fish Point to the east .\nSentence 2: Two bridges cross the river to Pental Island , to the west on Fish Point Road and in the east on Swan Hill at Fish Point .\nAnswer: A\nInput: Sentence 1: A Jill Day Comic stripe , drawn by Denis Gifford , was released in Star Comics ( 1954 ) , published by Gifford and Bob Monkhouse .\nSentence 2: A Jill Day comic strip drawn by Denis Gifford was published in Star Comics ( 1954 ) , edited by Gifford and Bob Monkhouse .\nAnswer: B\n'}
+{0: 'You classify a pair of sentences from the PAWS paraphrase dataset.\n            Decide whether the two sentences mean the same thing.\n            (A) Not a paraphrase: the sentences have different meanings.\n            (B) Paraphrase: the sentences have the same meaning.\n            Reply with only A or B.Here are some examples of inputs and outputs:\nInput: Sentence 1: 1 January 2012 , the district population was 89,500 , of which 22.8 % is rural and 77.2 % is urban population .\nSentence 2: On 1 January 2012 , the district population was 89,500 , of which 22.8 % were urban and 77.2 % rural population .\nAnswer: A\nInput: Sentence 1: In 1690 , Louis Louis Rudolph married Christine Louise in Aurich , daughter of Albert Ernest I , Prince of Oettingen , who had the following children who reached adulthood :\nSentence 2: Louis Rudolph married Christine Louise , daughter of Albert Ernest I , Prince of Oettingen , at Aurich in 1690 . They had the following children who reached adulthood :\nAnswer: B\n', 1: 'You classify a pair of sentences from the PAWS paraphrase dataset.\n            Decide whether the two sentences mean the same thing.\n            (A) Not a paraphrase: the sentences have different meanings.\n            (B) Paraphrase: the sentences have the same meaning.\n            Reply with only A or B.Here are some examples of inputs and outputs:\nInput: Sentence 1: This way , assertions can be evaluated as a framework feature with the method Debug.Assert , which is only provided when the DEBUG constant is defined .\nSentence 2: This allows assertions to be provided with the Debug.Assert method as a framework feature , which is only evaluated when the DEBUG - Constant is defined .\nAnswer: A\nInput: Sentence 1: The NBA season 1988 -- 89 was the 43rd season of the National Basketball Association .\nSentence 2: The 1988 season -- 89 National Basketball Association was the 43rd NBA season .\nAnswer: B\n', 2: "You classify a pair of sentences from the PAWS paraphrase dataset.\n            Decide whether the two sentences mean the same thing.\n            (A) Not a paraphrase: the sentences have different meanings.\n            (B) Paraphrase: the sentences have the same meaning.\n            Reply with only A or B.Here are some examples of inputs and outputs:\nInput: Sentence 1: `` Symphonic Poem '' had some details and nuances tweaked , and was used as the entire second act like it had been at Symphonic Legends .\nSentence 2: `` Symphonic Poem '' had used some details and nuances and was adapted like the entire second act as it had been at Symphonic Legends .\nAnswer: A\nInput: Sentence 1: Mike Monroney was challenged by A.S. Thomas in the Democratic Prefix in 1950 .\nSentence 2: Mike Monroney was challenged in the Democratic primary by A.S. Thomas in 1950 .\nAnswer: B\n", 3: 'You classify a pair of sentences from the PAWS paraphrase dataset.\n            Decide whether the two sentences mean the same thing.\n            (A) Not a paraphrase: the sentences have different meanings.\n            (B) Paraphrase: the sentences have the same meaning.\n            Reply with only A or B.Here are some examples of inputs and outputs:\nInput: Sentence 1: Two bridges cross the river to Pental Island , on Swan Hill in the west , and Fish Point Road in the Fish Point to the east .\nSentence 2: Two bridges cross the river to Pental Island , to the west on Fish Point Road and in the east on Swan Hill at Fish Point .\nAnswer: A\nInput: Sentence 1: A Jill Day Comic stripe , drawn by Denis Gifford , was released in Star Comics ( 1954 ) , published by Gifford and Bob Monkhouse .\nSentence 2: A Jill Day comic strip drawn by Denis Gifford was published in Star Comics ( 1954 ) , edited by Gifford and Bob Monkhouse .\nAnswer: B\n', 4: 'You classify a pair of sentences from the PAWS paraphrase dataset.\n            Decide whether the two sentences mean the same thing.\n            (A) Not a paraphrase: the sentences have different meanings.\n            (B) Paraphrase: the sentences have the same meaning.\n            Reply with only A or B.Here are some examples of inputs and outputs:\nInput: Sentence 1: Rockox House is a Belgian private residence of the Rockox family and a former museum of the KBC Bank in the city of Antwerp , Belgium .\nSentence 2: Rockox House is a former residence of the Rockox family and the Belgian private museum of KBC Bank in the city of Antwerp , Belgium .\nAnswer: A\nInput: Sentence 1: Szabina Tápai ( born 30 January 1986 in Kiskunhalas ) is a Hungarian handballer who plays for Szent István SE in the second league .\nSentence 2: Szabina Tápai ( born January 30 , 1986 in Kiskunhalas ) is a Hungarian handball player who plays in the second league for the Szent István SE .\nAnswer: B\n'}
+  0%|          | 0/5 [00:00<?, ?it/s]`torch_dtype` is deprecated! Use `dtype` instead!
+
+fold 0 greedy:   0%|          | 0/618 [00:00<?, ?it/s][AYou're using a Qwen2TokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+
+fold 0 greedy:   0%|          | 1/618 [00:10<1:43:28, 10.06s/it][A
+fold 0 greedy:   0%|          | 2/618 [00:10<43:08,  4.20s/it]  [A
+fold 0 greedy:   1%|          | 4/618 [00:10<16:38,  1.63s/it][A
+fold 0 greedy:   1%|          | 6/618 [00:10<09:11,  1.11it/s][A
+fold 0 greedy:   1%|▏         | 8/618 [00:10<05:50,  1.74it/s][A
+fold 0 greedy:   2%|▏         | 10/618 [00:10<04:02,  2.51it/s][A
+fold 0 greedy:   2%|▏         | 12/618 [00:11<03:38,  2.77it/s][A
+fold 0 greedy:   2%|▏         | 14/618 [00:12<04:14,  2.38it/s][A
+fold 0 greedy:   2%|▏         | 15/618 [00:12<04:03,  2.48it/s][A
+fold 0 greedy:   3%|▎         | 17/618 [00:13<02:56,  3.40it/s][A
+fold 0 greedy:   3%|▎         | 19/618 [00:13<02:16,  4.40it/s][A
+fold 0 greedy:   3%|▎         | 21/618 [00:13<01:49,  5.44it/s][A
+fold 0 greedy:   4%|▎         | 23/618 [00:13<01:31,  6.48it/s][A
+fold 0 greedy:   4%|▍         | 25/618 [00:13<01:19,  7.42it/s][A
+fold 0 greedy:   4%|▍         | 26/618 [00:14<02:46,  3.56it/s][A
+fold 0 greedy:   4%|▍         | 27/618 [00:16<05:17,  1.86it/s][A
+fold 0 greedy:   5%|▍         | 29/618 [00:16<03:38,  2.69it/s][A
+fold 0 greedy:   5%|▌         | 31/618 [00:16<02:40,  3.65it/s][A
+fold 0 greedy:   5%|▌         | 32/618 [00:17<03:42,  2.64it/s][A
+fold 0 greedy:   6%|▌         | 34/618 [00:17<02:41,  3.63it/s][A
+fold 0 greedy:   6%|▌         | 36/618 [00:17<02:03,  4.71it/s][A
+fold 0 greedy:   6%|▌         | 38/618 [00:17<01:40,  5.77it/s][A
+fold 0 greedy:   6%|▋         | 40/618 [00:18<01:25,  6.75it/s][A
+fold 0 greedy:   7%|▋         | 42/618 [00:18<01:14,  7.71it/s][A
+fold 0 greedy:   7%|▋         | 44/618 [00:18<01:28,  6.48it/s][A
+fold 0 greedy:   7%|▋         | 46/618 [00:18<01:17,  7.39it/s][A
+fold 0 greedy:   8%|▊         | 48/618 [00:19<01:09,  8.24it/s][A
+fold 0 greedy:   8%|▊         | 50/618 [00:19<01:03,  8.92it/s][A
+fold 0 greedy:   8%|▊         | 52/618 [00:19<00:59,  9.47it/s][A
+fold 0 greedy:   9%|▊         | 54/618 [00:19<00:57,  9.85it/s][A
+fold 0 greedy:   9%|▉         | 56/618 [00:20<01:15,  7.43it/s][A
+fold 0 greedy:   9%|▉         | 57/618 [00:21<02:56,  3.18it/s][A
+fold 0 greedy:  10%|▉         | 59/618 [00:21<02:13,  4.19it/s][A
+fold 0 greedy:  10%|▉         | 61/618 [00:21<02:08,  4.35it/s][A
+fold 0 greedy:  10%|█         | 63/618 [00:22<01:43,  5.38it/s][A
+fold 0 greedy:  11%|█         | 65/618 [00:22<01:26,  6.40it/s][A
+fold 0 greedy:  11%|█         | 67/618 [00:22<01:14,  7.35it/s][A
+fold 0 greedy:  11%|█         | 69/618 [00:22<01:06,  8.21it/s][A
+fold 0 greedy:  11%|█▏        | 71/618 [00:22<01:01,  8.87it/s][A
+fold 0 greedy:  12%|█▏        | 73/618 [00:22<00:57,  9.44it/s][A
+fold 0 greedy:  12%|█▏        | 75/618 [00:23<00:54,  9.88it/s][A
+fold 0 greedy:  12%|█▏        | 77/618 [00:23<01:18,  6.88it/s][A
+fold 0 greedy:  13%|█▎        | 78/618 [00:24<02:57,  3.05it/s][A
+fold 0 greedy:  13%|█▎        | 80/618 [00:24<02:13,  4.04it/s][A
+fold 0 greedy:  13%|█▎        | 82/618 [00:25<01:45,  5.09it/s][A
+fold 0 greedy:  14%|█▎        | 84/618 [00:25<01:26,  6.14it/s][A
+fold 0 greedy:  14%|█▍        | 86/618 [00:25<01:14,  7.13it/s][A
+fold 0 greedy:  14%|█▍        | 88/618 [00:25<01:06,  7.99it/s][A
+fold 0 greedy:  15%|█▍        | 90/618 [00:25<01:00,  8.73it/s][A
+fold 0 greedy:  15%|█▍        | 92/618 [00:26<00:56,  9.32it/s][A
+fold 0 greedy:  15%|█▌        | 94/618 [00:26<00:53,  9.74it/s][A
+fold 0 greedy:  16%|█▌        | 96/618 [00:26<00:51, 10.09it/s][A
+fold 0 greedy:  16%|█▌        | 98/618 [00:26<00:50, 10.31it/s][A
+fold 0 greedy:  16%|█▌        | 100/618 [00:26<00:49, 10.53it/s][A
+fold 0 greedy:  17%|█▋        | 102/618 [00:28<02:37,  3.28it/s][A
+fold 0 greedy:  17%|█▋        | 104/618 [00:28<02:03,  4.15it/s][A
+fold 0 greedy:  17%|█▋        | 106/618 [00:29<01:40,  5.10it/s][A
+fold 0 greedy:  17%|█▋        | 107/618 [00:30<03:42,  2.29it/s][A
+fold 0 greedy:  18%|█▊        | 109/618 [00:30<02:42,  3.13it/s][A
+fold 0 greedy:  18%|█▊        | 111/618 [00:30<02:05,  4.05it/s][A
+fold 0 greedy:  18%|█▊        | 113/618 [00:30<01:39,  5.08it/s][A
+fold 0 greedy:  19%|█▊        | 115/618 [00:31<01:22,  6.11it/s][A
+fold 0 greedy:  19%|█▉        | 117/618 [00:31<01:10,  7.06it/s][A
+fold 0 greedy:  19%|█▉        | 119/618 [00:32<01:49,  4.56it/s][A
+fold 0 greedy:  20%|█▉        | 121/618 [00:32<01:29,  5.56it/s][A
+fold 0 greedy:  20%|█▉        | 123/618 [00:32<01:15,  6.52it/s][A
+fold 0 greedy:  20%|██        | 125/618 [00:32<01:06,  7.43it/s][A
+fold 0 greedy:  21%|██        | 127/618 [00:33<01:34,  5.18it/s][A
+fold 0 greedy:  21%|██        | 129/618 [00:33<01:19,  6.17it/s][A
+fold 0 greedy:  21%|██        | 131/618 [00:33<01:08,  7.12it/s][A
+fold 0 greedy:  22%|██▏       | 133/618 [00:33<01:00,  7.97it/s][A
+fold 0 greedy:  22%|██▏       | 134/618 [00:34<01:24,  5.71it/s][A
+fold 0 greedy:  22%|██▏       | 136/618 [00:34<01:10,  6.81it/s][A
+fold 0 greedy:  22%|██▏       | 137/618 [00:34<01:27,  5.48it/s][A
+fold 0 greedy:  22%|██▏       | 138/618 [00:35<03:16,  2.44it/s][A
+fold 0 greedy:  23%|██▎       | 140/618 [00:36<02:17,  3.48it/s][A
+fold 0 greedy:  23%|██▎       | 142/618 [00:36<01:43,  4.58it/s][A
+fold 0 greedy:  23%|██▎       | 144/618 [00:36<01:23,  5.70it/s][A
+fold 0 greedy:  24%|██▎       | 146/618 [00:36<01:09,  6.80it/s][A
+fold 0 greedy:  24%|██▍       | 147/618 [00:36<01:05,  7.16it/s][A
+fold 0 greedy:  24%|██▍       | 148/618 [00:36<01:01,  7.60it/s][A
+fold 0 greedy:  24%|██▍       | 150/618 [00:38<03:21,  2.33it/s][A
+fold 0 greedy:  24%|██▍       | 151/618 [00:40<05:29,  1.42it/s][A
+fold 0 greedy:  25%|██▍       | 153/618 [00:40<03:40,  2.11it/s][A
+fold 0 greedy:  25%|██▌       | 155/618 [00:40<02:38,  2.93it/s][A
+fold 0 greedy:  25%|██▌       | 157/618 [00:42<03:22,  2.27it/s][A
+fold 0 greedy:  26%|██▌       | 159/618 [00:42<02:30,  3.06it/s][A
+fold 0 greedy:  26%|██▌       | 161/618 [00:42<01:55,  3.96it/s][A
+fold 0 greedy:  26%|██▌       | 162/618 [00:43<03:16,  2.32it/s][A
+fold 0 greedy:  27%|██▋       | 164/618 [00:43<02:22,  3.19it/s][A
+fold 0 greedy:  27%|██▋       | 166/618 [00:44<01:48,  4.17it/s][A
+fold 0 greedy:  27%|██▋       | 168/618 [00:44<02:23,  3.14it/s][A
+fold 0 greedy:  28%|██▊       | 170/618 [00:46<02:57,  2.53it/s][A
+fold 0 greedy:  28%|██▊       | 172/618 [00:46<02:14,  3.32it/s][A
+fold 0 greedy:  28%|██▊       | 174/618 [00:46<01:45,  4.22it/s][A
+fold 0 greedy:  28%|██▊       | 176/618 [00:46<01:24,  5.21it/s][A
+fold 0 greedy:  29%|██▉       | 178/618 [00:46<01:10,  6.21it/s][A
+fold 0 greedy:  29%|██▉       | 180/618 [00:47<01:01,  7.13it/s][A
+fold 0 greedy:  29%|██▉       | 182/618 [00:48<01:48,  4.02it/s][A
+fold 0 greedy:  30%|██▉       | 183/618 [00:48<02:31,  2.88it/s][A
+fold 0 greedy:  30%|██▉       | 185/618 [00:50<03:10,  2.28it/s][A
+fold 0 greedy:  30%|███       | 187/618 [00:50<02:20,  3.07it/s][A
+fold 0 greedy:  30%|███       | 188/618 [00:51<03:13,  2.22it/s][A
+fold 0 greedy:  31%|███       | 190/618 [00:51<02:18,  3.08it/s][A
+fold 0 greedy:  31%|███       | 192/618 [00:51<01:45,  4.06it/s][A
+fold 0 greedy:  31%|███▏      | 194/618 [00:51<01:23,  5.11it/s][A
+fold 0 greedy:  32%|███▏      | 196/618 [00:51<01:08,  6.15it/s][A
+fold 0 greedy:  32%|███▏      | 197/618 [00:52<02:10,  3.22it/s][A
+fold 0 greedy:  32%|███▏      | 198/618 [00:53<03:14,  2.16it/s][A
+fold 0 greedy:  32%|███▏      | 200/618 [00:54<02:15,  3.09it/s][A
+fold 0 greedy:  33%|███▎      | 202/618 [00:54<01:41,  4.12it/s][A
+fold 0 greedy:  33%|███▎      | 204/618 [00:54<01:19,  5.19it/s][A
+fold 0 greedy:  33%|███▎      | 206/618 [00:54<01:05,  6.27it/s][A
+fold 0 greedy:  34%|███▎      | 208/618 [00:54<00:56,  7.25it/s][A
+fold 0 greedy:  34%|███▍      | 210/618 [00:55<00:50,  8.12it/s][A
+fold 0 greedy:  34%|███▍      | 212/618 [00:55<01:20,  5.04it/s][A
+fold 0 greedy:  35%|███▍      | 214/618 [00:55<01:06,  6.06it/s][A
+fold 0 greedy:  35%|███▍      | 216/618 [00:56<00:57,  7.02it/s][A
+fold 0 greedy:  35%|███▌      | 218/618 [00:56<00:50,  7.91it/s][A
+fold 0 greedy:  36%|███▌      | 220/618 [00:56<00:46,  8.57it/s][A
+fold 0 greedy:  36%|███▌      | 222/618 [00:56<00:43,  9.20it/s][A
+fold 0 greedy:  36%|███▌      | 224/618 [00:56<00:40,  9.71it/s][A
+fold 0 greedy:  37%|███▋      | 226/618 [00:57<00:38, 10.12it/s][A
+fold 0 greedy:  37%|███▋      | 228/618 [00:57<00:37, 10.41it/s][A
+fold 0 greedy:  37%|███▋      | 230/618 [00:57<00:36, 10.62it/s][A
+fold 0 greedy:  38%|███▊      | 232/618 [00:57<00:35, 10.73it/s][A
+fold 0 greedy:  38%|███▊      | 234/618 [00:57<00:35, 10.84it/s][A
+fold 0 greedy:  38%|███▊      | 236/618 [00:57<00:35, 10.89it/s][A
+fold 0 greedy:  39%|███▊      | 238/618 [01:00<02:50,  2.23it/s][A
+fold 0 greedy:  39%|███▉      | 240/618 [01:00<02:09,  2.92it/s][A
+fold 0 greedy:  39%|███▉      | 242/618 [01:00<01:40,  3.75it/s][A
+fold 0 greedy:  39%|███▉      | 244/618 [01:02<03:05,  2.02it/s][A
+fold 0 greedy:  40%|███▉      | 246/618 [01:04<03:18,  1.88it/s][A
+fold 0 greedy:  40%|████      | 248/618 [01:04<02:27,  2.50it/s][A
+fold 0 greedy:  40%|████      | 250/618 [01:04<01:52,  3.26it/s][A
+fold 0 greedy:  41%|████      | 251/618 [01:04<01:53,  3.22it/s][A
+fold 0 greedy:  41%|████      | 253/618 [01:05<01:26,  4.23it/s][A
+fold 0 greedy:  41%|████▏     | 255/618 [01:05<01:08,  5.29it/s][A
+fold 0 greedy:  42%|████▏     | 257/618 [01:08<03:36,  1.66it/s][A
+fold 0 greedy:  42%|████▏     | 258/618 [01:09<03:57,  1.52it/s][A
+fold 0 greedy:  42%|████▏     | 260/618 [01:09<02:45,  2.16it/s][A
+fold 0 greedy:  42%|████▏     | 262/618 [01:09<02:00,  2.95it/s][A
+fold 0 greedy:  43%|████▎     | 264/618 [01:09<01:32,  3.85it/s][A
+fold 0 greedy:  43%|████▎     | 266/618 [01:10<01:30,  3.91it/s][A
+fold 0 greedy:  43%|████▎     | 268/618 [01:10<01:11,  4.88it/s][A
+fold 0 greedy:  44%|████▎     | 270/618 [01:10<00:59,  5.90it/s][A
+fold 0 greedy:  44%|████▍     | 272/618 [01:10<00:50,  6.89it/s][A
+fold 0 greedy:  44%|████▍     | 274/618 [01:10<00:44,  7.80it/s][A
+fold 0 greedy:  45%|████▍     | 276/618 [01:12<01:40,  3.42it/s][A
+fold 0 greedy:  45%|████▍     | 278/618 [01:12<01:18,  4.31it/s][A
+fold 0 greedy:  45%|████▌     | 280/618 [01:12<01:03,  5.29it/s][A
+fold 0 greedy:  46%|████▌     | 282/618 [01:12<00:53,  6.25it/s][A
+fold 0 greedy:  46%|████▌     | 284/618 [01:12<00:46,  7.16it/s][A
+fold 0 greedy:  46%|████▋     | 286/618 [01:13<00:41,  7.97it/s][A
+fold 0 greedy:  47%|████▋     | 288/618 [01:13<00:37,  8.70it/s][A
+fold 0 greedy:  47%|████▋     | 290/618 [01:13<00:35,  9.31it/s][A
+fold 0 greedy:  47%|████▋     | 292/618 [01:13<00:33,  9.78it/s][A
+fold 0 greedy:  48%|████▊     | 294/618 [01:13<00:31, 10.15it/s][A
+fold 0 greedy:  48%|████▊     | 296/618 [01:16<02:32,  2.11it/s][A
+fold 0 greedy:  48%|████▊     | 298/618 [01:16<01:54,  2.78it/s][A
+fold 0 greedy:  49%|████▊     | 300/618 [01:16<01:28,  3.58it/s][A
+fold 0 greedy:  49%|████▉     | 302/618 [01:17<01:21,  3.86it/s][A
+fold 0 greedy:  49%|████▉     | 303/618 [01:18<02:36,  2.01it/s][A
+fold 0 greedy:  49%|████▉     | 304/618 [01:20<03:44,  1.40it/s][A
+fold 0 greedy:  49%|████▉     | 305/618 [01:21<04:03,  1.29it/s][A
+fold 0 greedy:  50%|████▉     | 307/618 [01:22<03:47,  1.37it/s][A
+fold 0 greedy:  50%|█████     | 309/618 [01:23<02:35,  1.99it/s][A
+fold 0 greedy:  50%|█████     | 311/618 [01:24<03:02,  1.68it/s][A
+fold 0 greedy:  51%|█████     | 313/618 [01:24<02:11,  2.32it/s][A
+fold 0 greedy:  51%|█████     | 315/618 [01:24<01:37,  3.09it/s][A
+fold 0 greedy:  51%|█████▏    | 317/618 [01:25<01:15,  3.99it/s][A
+fold 0 greedy:  52%|█████▏    | 319/618 [01:26<01:32,  3.22it/s][A
+fold 0 greedy:  52%|█████▏    | 321/618 [01:26<01:12,  4.10it/s][A
+fold 0 greedy:  52%|█████▏    | 323/618 [01:26<00:58,  5.06it/s][A
+fold 0 greedy:  53%|█████▎    | 325/618 [01:26<00:48,  6.05it/s][A
+fold 0 greedy:  53%|█████▎    | 327/618 [01:26<00:41,  6.98it/s][A
+fold 0 greedy:  53%|█████▎    | 329/618 [01:26<00:36,  7.85it/s][A
+fold 0 greedy:  54%|█████▎    | 331/618 [01:27<00:33,  8.58it/s][A
+fold 0 greedy:  54%|█████▍    | 333/618 [01:28<01:18,  3.63it/s][A
+fold 0 greedy:  54%|█████▍    | 335/618 [01:28<01:02,  4.55it/s][A
+fold 0 greedy:  55%|█████▍    | 337/618 [01:29<01:34,  2.97it/s][A
+fold 0 greedy:  55%|█████▍    | 339/618 [01:29<01:13,  3.80it/s][A
+fold 0 greedy:  55%|█████▌    | 341/618 [01:30<00:58,  4.74it/s][A
+fold 0 greedy:  56%|█████▌    | 343/618 [01:30<00:48,  5.72it/s][A
+fold 0 greedy:  56%|█████▌    | 345/618 [01:30<00:40,  6.67it/s][A
+fold 0 greedy:  56%|█████▌    | 347/618 [01:30<00:35,  7.58it/s][A
+fold 0 greedy:  56%|█████▋    | 349/618 [01:32<01:29,  3.00it/s][A
+fold 0 greedy:  57%|█████▋    | 351/618 [01:32<01:09,  3.82it/s][A
+fold 0 greedy:  57%|█████▋    | 352/618 [01:33<01:30,  2.95it/s][A
+fold 0 greedy:  57%|█████▋    | 354/618 [01:33<01:07,  3.91it/s][A
+fold 0 greedy:  58%|█████▊    | 356/618 [01:33<00:53,  4.94it/s][A
+fold 0 greedy:  58%|█████▊    | 358/618 [01:33<00:43,  5.98it/s][A
+fold 0 greedy:  58%|█████▊    | 360/618 [01:35<01:26,  2.97it/s][A
+fold 0 greedy:  59%|█████▊    | 362/618 [01:35<01:06,  3.84it/s][A
+fold 0 greedy:  59%|█████▉    | 364/618 [01:35<00:53,  4.78it/s][A
+fold 0 greedy:  59%|█████▉    | 366/618 [01:35<00:43,  5.79it/s][A
+fold 0 greedy:  60%|█████▉    | 368/618 [01:35<00:37,  6.74it/s][A
+fold 0 greedy:  60%|█████▉    | 370/618 [01:36<01:05,  3.80it/s][A
+fold 0 greedy:  60%|██████    | 372/618 [01:37<00:51,  4.74it/s][A
+fold 0 greedy:  60%|██████    | 373/618 [01:37<00:56,  4.32it/s][A
+fold 0 greedy:  61%|██████    | 375/618 [01:37<00:44,  5.44it/s][A
+fold 0 greedy:  61%|██████    | 377/618 [01:37<00:36,  6.52it/s][A
+fold 0 greedy:  61%|██████▏   | 379/618 [01:38<00:31,  7.50it/s][A
+fold 0 greedy:  62%|██████▏   | 381/618 [01:38<00:28,  8.38it/s][A
+fold 0 greedy:  62%|██████▏   | 383/618 [01:38<00:25,  9.05it/s][A
+fold 0 greedy:  62%|██████▏   | 385/618 [01:40<01:29,  2.61it/s][A
+fold 0 greedy:  63%|██████▎   | 387/618 [01:40<01:08,  3.39it/s][A
+fold 0 greedy:  63%|██████▎   | 388/618 [01:41<01:39,  2.31it/s][A
+fold 0 greedy:  63%|██████▎   | 390/618 [01:41<01:12,  3.16it/s][A
+fold 0 greedy:  63%|██████▎   | 392/618 [01:43<01:52,  2.01it/s][A
+fold 0 greedy:  64%|██████▎   | 393/618 [01:44<02:17,  1.64it/s][A
+fold 0 greedy:  64%|██████▍   | 395/618 [01:44<01:35,  2.33it/s][A
+fold 0 greedy:  64%|██████▍   | 397/618 [01:44<01:09,  3.17it/s][A
+fold 0 greedy:  65%|██████▍   | 399/618 [01:45<00:53,  4.12it/s][A
+fold 0 greedy:  65%|██████▍   | 401/618 [01:45<00:43,  5.04it/s][A
+fold 0 greedy:  65%|██████▌   | 402/618 [01:47<01:59,  1.81it/s][A
+fold 0 greedy:  65%|██████▌   | 404/618 [01:47<01:24,  2.54it/s][A
+fold 0 greedy:  66%|██████▌   | 406/618 [01:47<01:02,  3.41it/s][A
+fold 0 greedy:  66%|██████▌   | 407/618 [01:49<01:51,  1.90it/s][A
+fold 0 greedy:  66%|██████▌   | 409/618 [01:49<01:17,  2.68it/s][A
+fold 0 greedy:  67%|██████▋   | 411/618 [01:49<00:57,  3.59it/s][A
+fold 0 greedy:  67%|██████▋   | 413/618 [01:49<00:44,  4.58it/s][A
+fold 0 greedy:  67%|██████▋   | 415/618 [01:50<00:36,  5.61it/s][A
+fold 0 greedy:  67%|██████▋   | 417/618 [01:50<00:30,  6.65it/s][A
+fold 0 greedy:  68%|██████▊   | 419/618 [01:50<00:26,  7.58it/s][A
+fold 0 greedy:  68%|██████▊   | 421/618 [01:50<00:23,  8.36it/s][A
+fold 0 greedy:  68%|██████▊   | 423/618 [01:51<00:52,  3.69it/s][A
+fold 0 greedy:  69%|██████▊   | 424/618 [01:52<00:46,  4.14it/s][A
+fold 0 greedy:  69%|██████▉   | 426/618 [01:52<00:36,  5.26it/s][A
+fold 0 greedy:  69%|██████▉   | 428/618 [01:52<00:29,  6.35it/s][A
+fold 0 greedy:  70%|██████▉   | 430/618 [01:52<00:25,  7.35it/s][A
+fold 0 greedy:  70%|██████▉   | 432/618 [01:52<00:22,  8.24it/s][A
+fold 0 greedy:  70%|███████   | 434/618 [01:52<00:20,  8.91it/s][A
+fold 0 greedy:  71%|███████   | 436/618 [01:53<00:19,  9.50it/s][A
+fold 0 greedy:  71%|███████   | 438/618 [01:53<00:18,  9.95it/s][A
+fold 0 greedy:  71%|███████   | 440/618 [01:54<00:42,  4.20it/s][A
+fold 0 greedy:  72%|███████▏  | 442/618 [01:54<00:33,  5.18it/s][A
+fold 0 greedy:  72%|███████▏  | 444/618 [01:54<00:28,  6.14it/s][A
+fold 0 greedy:  72%|███████▏  | 446/618 [01:54<00:24,  7.09it/s][A
+fold 0 greedy:  72%|███████▏  | 448/618 [01:55<00:21,  7.96it/s][A
+fold 0 greedy:  73%|███████▎  | 450/618 [01:55<00:19,  8.72it/s][A
+fold 0 greedy:  73%|███████▎  | 452/618 [01:55<00:17,  9.30it/s][A
+fold 0 greedy:  73%|███████▎  | 454/618 [01:55<00:16,  9.80it/s][A
+fold 0 greedy:  74%|███████▍  | 456/618 [01:55<00:15, 10.16it/s][A
+fold 0 greedy:  74%|███████▍  | 458/618 [01:55<00:15, 10.37it/s][A
+fold 0 greedy:  74%|███████▍  | 460/618 [01:56<00:28,  5.49it/s][A
+fold 0 greedy:  75%|███████▍  | 462/618 [01:56<00:24,  6.48it/s][A
+fold 0 greedy:  75%|███████▌  | 464/618 [01:57<00:20,  7.40it/s][A
+fold 0 greedy:  75%|███████▌  | 466/618 [01:58<00:44,  3.42it/s][A
+fold 0 greedy:  76%|███████▌  | 468/618 [01:58<00:34,  4.31it/s][A
+fold 0 greedy:  76%|███████▌  | 470/618 [01:58<00:27,  5.29it/s][A
+fold 0 greedy:  76%|███████▌  | 471/618 [01:59<00:31,  4.68it/s][A
+fold 0 greedy:  77%|███████▋  | 473/618 [01:59<00:24,  5.81it/s][A
+fold 0 greedy:  77%|███████▋  | 475/618 [01:59<00:20,  6.86it/s][A
+fold 0 greedy:  77%|███████▋  | 476/618 [02:00<00:56,  2.51it/s][A
+fold 0 greedy:  77%|███████▋  | 478/618 [02:01<00:40,  3.44it/s][A
+fold 0 greedy:  78%|███████▊  | 480/618 [02:01<00:30,  4.47it/s][A
+fold 0 greedy:  78%|███████▊  | 482/618 [02:01<00:24,  5.54it/s][A
+fold 0 greedy:  78%|███████▊  | 484/618 [02:01<00:20,  6.58it/s][A
+fold 0 greedy:  79%|███████▊  | 486/618 [02:01<00:17,  7.53it/s][A
+fold 0 greedy:  79%|███████▉  | 488/618 [02:03<00:43,  3.01it/s][A
+fold 0 greedy:  79%|███████▉  | 490/618 [02:03<00:33,  3.87it/s][A
+fold 0 greedy:  80%|███████▉  | 492/618 [02:04<00:43,  2.88it/s][A
+fold 0 greedy:  80%|███████▉  | 494/618 [02:04<00:33,  3.71it/s][A
+fold 0 greedy:  80%|████████  | 496/618 [02:05<00:41,  2.91it/s][A
+fold 0 greedy:  81%|████████  | 498/618 [02:06<00:32,  3.74it/s][A
+fold 0 greedy:  81%|████████  | 500/618 [02:06<00:25,  4.67it/s][A
+fold 0 greedy:  81%|████████  | 502/618 [02:06<00:20,  5.64it/s][A
+fold 0 greedy:  81%|████████▏ | 503/618 [02:08<00:52,  2.21it/s][A
+fold 0 greedy:  82%|████████▏ | 505/618 [02:08<00:37,  3.02it/s][A
+fold 0 greedy:  82%|████████▏ | 507/618 [02:11<01:13,  1.50it/s][A
+fold 0 greedy:  82%|████████▏ | 509/618 [02:11<00:52,  2.07it/s][A
+fold 0 greedy:  83%|████████▎ | 511/618 [02:11<00:38,  2.77it/s][A
+fold 0 greedy:  83%|████████▎ | 513/618 [02:12<00:40,  2.58it/s][A
+fold 0 greedy:  83%|████████▎ | 515/618 [02:12<00:30,  3.36it/s][A
+fold 0 greedy:  84%|████████▎ | 517/618 [02:12<00:23,  4.26it/s][A
+fold 0 greedy:  84%|████████▍ | 519/618 [02:12<00:18,  5.24it/s][A
+fold 0 greedy:  84%|████████▍ | 521/618 [02:13<00:15,  6.26it/s][A
+fold 0 greedy:  85%|████████▍ | 523/618 [02:15<00:38,  2.45it/s][A
+fold 0 greedy:  85%|████████▍ | 525/618 [02:15<00:29,  3.19it/s][A
+fold 0 greedy:  85%|████████▌ | 527/618 [02:15<00:22,  4.06it/s][A
+fold 0 greedy:  86%|████████▌ | 529/618 [02:17<00:39,  2.24it/s][A
+fold 0 greedy:  86%|████████▌ | 531/618 [02:17<00:29,  2.95it/s][A
+fold 0 greedy:  86%|████████▌ | 533/618 [02:17<00:22,  3.78it/s][A
+fold 0 greedy:  87%|████████▋ | 535/618 [02:17<00:17,  4.72it/s][A
+fold 0 greedy:  87%|████████▋ | 537/618 [02:19<00:30,  2.62it/s][A
+fold 0 greedy:  87%|████████▋ | 539/618 [02:19<00:23,  3.40it/s][A
+fold 0 greedy:  88%|████████▊ | 541/618 [02:19<00:18,  4.24it/s][A
+fold 0 greedy:  88%|████████▊ | 543/618 [02:19<00:14,  5.20it/s][A
+fold 0 greedy:  88%|████████▊ | 545/618 [02:20<00:11,  6.18it/s][A
+fold 0 greedy:  89%|████████▊ | 547/618 [02:20<00:09,  7.15it/s][A
+fold 0 greedy:  89%|████████▉ | 549/618 [02:20<00:08,  7.96it/s][A
+fold 0 greedy:  89%|████████▉ | 551/618 [02:22<00:25,  2.65it/s][A
+fold 0 greedy:  89%|████████▉ | 553/618 [02:22<00:18,  3.43it/s][A
+fold 0 greedy:  90%|████████▉ | 555/618 [02:23<00:20,  3.14it/s][A
+fold 0 greedy:  90%|█████████ | 557/618 [02:24<00:21,  2.83it/s][A
+fold 0 greedy:  90%|█████████ | 559/618 [02:25<00:25,  2.33it/s][A
+fold 0 greedy:  91%|█████████ | 561/618 [02:25<00:18,  3.05it/s][A
+fold 0 greedy:  91%|█████████ | 563/618 [02:25<00:14,  3.90it/s][A
+fold 0 greedy:  91%|█████████▏| 565/618 [02:27<00:23,  2.21it/s][A
+fold 0 greedy:  92%|█████████▏| 567/618 [02:27<00:17,  2.91it/s][A
+fold 0 greedy:  92%|█████████▏| 569/618 [02:27<00:13,  3.74it/s][A
+fold 0 greedy:  92%|█████████▏| 570/618 [02:28<00:18,  2.62it/s][A
+fold 0 greedy:  92%|█████████▏| 571/618 [02:29<00:17,  2.70it/s][A
+fold 0 greedy:  93%|█████████▎| 573/618 [02:29<00:12,  3.73it/s][A
+fold 0 greedy:  93%|█████████▎| 574/618 [02:30<00:20,  2.12it/s][A
+fold 0 greedy:  93%|█████████▎| 576/618 [02:30<00:13,  3.02it/s][A
+fold 0 greedy:  93%|█████████▎| 577/618 [02:31<00:19,  2.09it/s][A
+fold 0 greedy:  94%|█████████▎| 579/618 [02:32<00:12,  3.01it/s][A
+fold 0 greedy:  94%|█████████▍| 580/618 [02:32<00:15,  2.51it/s][A
+fold 0 greedy:  94%|█████████▍| 582/618 [02:32<00:10,  3.53it/s][A
+fold 0 greedy:  94%|█████████▍| 583/618 [02:33<00:14,  2.44it/s][A
+fold 0 greedy:  95%|█████████▍| 585/618 [02:33<00:09,  3.46it/s][A
+fold 0 greedy:  95%|█████████▍| 587/618 [02:34<00:06,  4.54it/s][A
+fold 0 greedy:  95%|█████████▌| 589/618 [02:34<00:05,  5.64it/s][A
+fold 0 greedy:  96%|█████████▌| 591/618 [02:35<00:07,  3.41it/s][A
+fold 0 greedy:  96%|█████████▌| 593/618 [02:35<00:05,  4.36it/s][A
+fold 0 greedy:  96%|█████████▋| 595/618 [02:35<00:04,  5.38it/s][A
+fold 0 greedy:  97%|█████████▋| 597/618 [02:35<00:03,  6.38it/s][A
+fold 0 greedy:  97%|█████████▋| 599/618 [02:36<00:02,  7.33it/s][A
+fold 0 greedy:  97%|█████████▋| 601/618 [02:36<00:02,  8.17it/s][A
+fold 0 greedy:  98%|█████████▊| 603/618 [02:38<00:05,  2.52it/s][A
+fold 0 greedy:  98%|█████████▊| 605/618 [02:38<00:03,  3.29it/s][A
+fold 0 greedy:  98%|█████████▊| 607/618 [02:38<00:03,  3.64it/s][A
+fold 0 greedy:  99%|█████████▊| 609/618 [02:39<00:03,  2.91it/s][A
+fold 0 greedy:  99%|█████████▉| 611/618 [02:40<00:01,  3.73it/s][A
+fold 0 greedy:  99%|█████████▉| 613/618 [02:40<00:01,  4.65it/s][A
+fold 0 greedy: 100%|█████████▉| 615/618 [02:40<00:00,  5.64it/s][A
+fold 0 greedy: 100%|█████████▉| 617/618 [02:40<00:00,  6.62it/s][Afold 0 greedy: 100%|██████████| 618/618 [02:40<00:00,  3.85it/s]
+ 20%|██        | 1/5 [02:51<11:27, 171.84s/it]
+fold 1 greedy:   0%|          | 0/618 [00:00<?, ?it/s][A
+fold 1 greedy:   0%|          | 2/618 [00:00<00:52, 11.73it/s][A
+fold 1 greedy:   1%|          | 4/618 [00:00<00:52, 11.78it/s][A
+fold 1 greedy:   1%|          | 6/618 [00:00<00:53, 11.54it/s][A
+fold 1 greedy:   1%|▏         | 8/618 [00:00<00:51, 11.76it/s][A
+fold 1 greedy:   2%|▏         | 10/618 [00:00<00:52, 11.50it/s][A
+fold 1 greedy:   2%|▏         | 12/618 [00:01<00:51, 11.71it/s][A
+fold 1 greedy:   2%|▏         | 14/618 [00:01<00:51, 11.79it/s][A
+fold 1 greedy:   3%|▎         | 16/618 [00:01<00:51, 11.77it/s][A
+fold 1 greedy:   3%|▎         | 18/618 [00:01<00:50, 11.81it/s][A
+fold 1 greedy:   3%|▎         | 20/618 [00:01<00:50, 11.90it/s][A
+fold 1 greedy:   4%|▎         | 22/618 [00:01<00:50, 11.89it/s][A
+fold 1 greedy:   4%|▍         | 24/618 [00:02<00:49, 11.97it/s][A
+fold 1 greedy:   4%|▍         | 26/618 [00:02<00:49, 11.92it/s][A
+fold 1 greedy:   5%|▍         | 28/618 [00:02<00:49, 11.91it/s][A
+fold 1 greedy:   5%|▍         | 30/618 [00:02<00:49, 11.90it/s][A
+fold 1 greedy:   5%|▌         | 32/618 [00:02<00:48, 12.04it/s][A
+fold 1 greedy:   6%|▌         | 34/618 [00:02<00:48, 12.03it/s][A
+fold 1 greedy:   6%|▌         | 36/618 [00:03<00:48, 12.10it/s][A
+fold 1 greedy:   6%|▌         | 38/618 [00:03<00:47, 12.11it/s][A
+fold 1 greedy:   6%|▋         | 40/618 [00:03<00:47, 12.09it/s][A
+fold 1 greedy:   7%|▋         | 42/618 [00:03<00:47, 12.13it/s][A
+fold 1 greedy:   7%|▋         | 44/618 [00:03<00:46, 12.24it/s][A
+fold 1 greedy:   7%|▋         | 46/618 [00:03<00:46, 12.25it/s][A
+fold 1 greedy:   8%|▊         | 48/618 [00:04<00:46, 12.22it/s][A
+fold 1 greedy:   8%|▊         | 50/618 [00:04<00:46, 12.22it/s][A
+fold 1 greedy:   8%|▊         | 52/618 [00:04<00:46, 12.27it/s][A
+fold 1 greedy:   9%|▊         | 54/618 [00:04<00:45, 12.26it/s][A
+fold 1 greedy:   9%|▉         | 56/618 [00:04<00:45, 12.25it/s][A
+fold 1 greedy:   9%|▉         | 58/618 [00:04<00:46, 12.14it/s][A
+fold 1 greedy:  10%|▉         | 60/618 [00:04<00:45, 12.20it/s][A
+fold 1 greedy:  10%|█         | 62/618 [00:05<00:45, 12.21it/s][A
+fold 1 greedy:  10%|█         | 64/618 [00:05<00:45, 12.10it/s][A
+fold 1 greedy:  11%|█         | 66/618 [00:05<00:45, 12.18it/s][A
+fold 1 greedy:  11%|█         | 68/618 [00:05<00:45, 12.04it/s][A
+fold 1 greedy:  11%|█▏        | 70/618 [00:05<00:45, 12.02it/s][A
+fold 1 greedy:  12%|█▏        | 72/618 [00:05<00:45, 12.01it/s][A
+fold 1 greedy:  12%|█▏        | 74/618 [00:06<00:45, 11.99it/s][A
+fold 1 greedy:  12%|█▏        | 76/618 [00:06<00:45, 12.00it/s][A
+fold 1 greedy:  13%|█▎        | 78/618 [00:06<00:45, 11.91it/s][A
+fold 1 greedy:  13%|█▎        | 80/618 [00:06<00:44, 12.00it/s][A
+fold 1 greedy:  13%|█▎        | 82/618 [00:06<00:44, 12.05it/s][A
+fold 1 greedy:  14%|█▎        | 84/618 [00:06<00:44, 12.12it/s][A
+fold 1 greedy:  14%|█▍        | 86/618 [00:07<00:43, 12.14it/s][A
+fold 1 greedy:  14%|█▍        | 88/618 [00:07<00:43, 12.16it/s][A
+fold 1 greedy:  15%|█▍        | 90/618 [00:07<00:43, 12.04it/s][A
+fold 1 greedy:  15%|█▍        | 92/618 [00:07<00:43, 12.04it/s][A
+fold 1 greedy:  15%|█▌        | 94/618 [00:07<00:43, 12.12it/s][A
+fold 1 greedy:  16%|█▌        | 96/618 [00:07<00:42, 12.14it/s][A
+fold 1 greedy:  16%|█▌        | 98/618 [00:09<02:44,  3.16it/s][A
+fold 1 greedy:  16%|█▌        | 100/618 [00:09<02:07,  4.07it/s][A
+fold 1 greedy:  17%|█▋        | 102/618 [00:10<01:42,  5.05it/s][A
+fold 1 greedy:  17%|█▋        | 104/618 [00:10<01:24,  6.11it/s][A
+fold 1 greedy:  17%|█▋        | 106/618 [00:10<01:11,  7.19it/s][A
+fold 1 greedy:  17%|█▋        | 108/618 [00:10<01:02,  8.12it/s][A
+fold 1 greedy:  18%|█▊        | 110/618 [00:10<00:56,  9.00it/s][A
+fold 1 greedy:  18%|█▊        | 112/618 [00:10<00:51,  9.74it/s][A
+fold 1 greedy:  18%|█▊        | 114/618 [00:11<00:48, 10.35it/s][A
+fold 1 greedy:  19%|█▉        | 116/618 [00:11<00:46, 10.88it/s][A
+fold 1 greedy:  19%|█▉        | 118/618 [00:11<00:44, 11.27it/s][A
+fold 1 greedy:  19%|█▉        | 120/618 [00:11<00:43, 11.53it/s][A
+fold 1 greedy:  20%|█▉        | 122/618 [00:11<00:42, 11.72it/s][A
+fold 1 greedy:  20%|██        | 124/618 [00:11<00:41, 11.86it/s][A
+fold 1 greedy:  20%|██        | 126/618 [00:12<00:41, 11.91it/s][A
+fold 1 greedy:  21%|██        | 128/618 [00:13<02:00,  4.06it/s][A
+fold 1 greedy:  21%|██        | 130/618 [00:13<01:36,  5.08it/s][A
+fold 1 greedy:  21%|██▏       | 132/618 [00:13<01:18,  6.15it/s][A
+fold 1 greedy:  22%|██▏       | 134/618 [00:13<01:06,  7.23it/s][A
+fold 1 greedy:  22%|██▏       | 136/618 [00:13<00:58,  8.26it/s][A
+fold 1 greedy:  22%|██▏       | 138/618 [00:14<00:52,  9.16it/s][A
+fold 1 greedy:  23%|██▎       | 140/618 [00:15<02:45,  2.88it/s][A
+fold 1 greedy:  23%|██▎       | 142/618 [00:16<02:07,  3.74it/s][A
+fold 1 greedy:  23%|██▎       | 144/618 [00:16<01:40,  4.73it/s][A
+fold 1 greedy:  24%|██▎       | 146/618 [00:16<01:21,  5.78it/s][A
+fold 1 greedy:  24%|██▍       | 148/618 [00:16<01:08,  6.83it/s][A
+fold 1 greedy:  24%|██▍       | 150/618 [00:16<00:59,  7.86it/s][A
+fold 1 greedy:  25%|██▍       | 152/618 [00:16<00:53,  8.78it/s][A
+fold 1 greedy:  25%|██▍       | 154/618 [00:17<00:48,  9.57it/s][A
+fold 1 greedy:  25%|██▌       | 156/618 [00:17<00:45, 10.25it/s][A
+fold 1 greedy:  26%|██▌       | 158/618 [00:17<00:59,  7.78it/s][A
+fold 1 greedy:  26%|██▌       | 160/618 [00:17<00:52,  8.72it/s][A
+fold 1 greedy:  26%|██▌       | 162/618 [00:17<00:47,  9.55it/s][A
+fold 1 greedy:  27%|██▋       | 164/618 [00:18<00:44, 10.27it/s][A
+fold 1 greedy:  27%|██▋       | 166/618 [00:18<00:42, 10.70it/s][A
+fold 1 greedy:  27%|██▋       | 168/618 [00:18<00:40, 11.11it/s][A
+fold 1 greedy:  28%|██▊       | 170/618 [00:18<00:39, 11.36it/s][A
+fold 1 greedy:  28%|██▊       | 172/618 [00:18<00:38, 11.63it/s][A
+fold 1 greedy:  28%|██▊       | 174/618 [00:18<00:37, 11.77it/s][A
+fold 1 greedy:  28%|██▊       | 176/618 [00:20<02:26,  3.02it/s][A
+fold 1 greedy:  29%|██▉       | 178/618 [00:20<01:52,  3.90it/s][A
+fold 1 greedy:  29%|██▉       | 180/618 [00:21<01:29,  4.91it/s][A
+fold 1 greedy:  29%|██▉       | 182/618 [00:21<01:52,  3.87it/s][A
+fold 1 greedy:  30%|██▉       | 184/618 [00:22<01:29,  4.84it/s][A
+fold 1 greedy:  30%|███       | 186/618 [00:22<01:13,  5.91it/s][A
+fold 1 greedy:  30%|███       | 188/618 [00:22<01:16,  5.59it/s][A
+fold 1 greedy:  31%|███       | 190/618 [00:22<01:04,  6.62it/s][A
+fold 1 greedy:  31%|███       | 192/618 [00:23<01:10,  6.02it/s][A
+fold 1 greedy:  31%|███▏      | 194/618 [00:23<00:59,  7.07it/s][A
+fold 1 greedy:  32%|███▏      | 196/618 [00:23<00:52,  8.10it/s][A
+fold 1 greedy:  32%|███▏      | 198/618 [00:23<00:46,  9.04it/s][A
+fold 1 greedy:  32%|███▏      | 200/618 [00:23<00:42,  9.80it/s][A
+fold 1 greedy:  33%|███▎      | 202/618 [00:25<02:32,  2.73it/s][A
+fold 1 greedy:  33%|███▎      | 204/618 [00:25<01:56,  3.55it/s][A
+fold 1 greedy:  33%|███▎      | 206/618 [00:26<01:31,  4.51it/s][A
+fold 1 greedy:  34%|███▎      | 208/618 [00:26<01:14,  5.53it/s][A
+fold 1 greedy:  34%|███▍      | 210/618 [00:26<01:01,  6.63it/s][A
+fold 1 greedy:  34%|███▍      | 212/618 [00:27<01:31,  4.43it/s][A
+fold 1 greedy:  35%|███▍      | 214/618 [00:27<01:13,  5.47it/s][A
+fold 1 greedy:  35%|███▍      | 216/618 [00:27<01:01,  6.55it/s][A
+fold 1 greedy:  35%|███▌      | 218/618 [00:27<00:52,  7.62it/s][A
+fold 1 greedy:  36%|███▌      | 220/618 [00:27<00:46,  8.59it/s][A
+fold 1 greedy:  36%|███▌      | 222/618 [00:28<00:42,  9.39it/s][A
+fold 1 greedy:  36%|███▌      | 224/618 [00:28<00:39, 10.08it/s][A
+fold 1 greedy:  37%|███▋      | 226/618 [00:28<00:36, 10.66it/s][A
+fold 1 greedy:  37%|███▋      | 228/618 [00:28<00:35, 11.09it/s][A
+fold 1 greedy:  37%|███▋      | 230/618 [00:28<00:34, 11.39it/s][A
+fold 1 greedy:  38%|███▊      | 232/618 [00:28<00:33, 11.61it/s][A
+fold 1 greedy:  38%|███▊      | 234/618 [00:29<00:32, 11.82it/s][A
+fold 1 greedy:  38%|███▊      | 236/618 [00:29<00:32, 11.93it/s][A
+fold 1 greedy:  39%|███▊      | 238/618 [00:29<00:31, 11.99it/s][A
+fold 1 greedy:  39%|███▉      | 240/618 [00:29<00:31, 12.11it/s][A
+fold 1 greedy:  39%|███▉      | 242/618 [00:29<00:31, 12.07it/s][A
+fold 1 greedy:  39%|███▉      | 244/618 [00:29<00:30, 12.16it/s][A
+fold 1 greedy:  40%|███▉      | 246/618 [00:30<00:30, 12.22it/s][A
+fold 1 greedy:  40%|████      | 248/618 [00:30<00:30, 12.26it/s][A
+fold 1 greedy:  40%|████      | 250/618 [00:31<01:44,  3.52it/s][A
+fold 1 greedy:  41%|████      | 252/618 [00:31<01:21,  4.48it/s][A
+fold 1 greedy:  41%|████      | 254/618 [00:32<01:06,  5.50it/s][A
+fold 1 greedy:  41%|████▏     | 256/618 [00:32<00:54,  6.58it/s][A
+fold 1 greedy:  42%|████▏     | 258/618 [00:32<00:47,  7.65it/s][A
+fold 1 greedy:  42%|████▏     | 260/618 [00:32<00:41,  8.65it/s][A
+fold 1 greedy:  42%|████▏     | 262/618 [00:32<00:50,  7.04it/s][A
+fold 1 greedy:  43%|████▎     | 264/618 [00:33<00:44,  8.02it/s][A
+fold 1 greedy:  43%|████▎     | 266/618 [00:33<00:39,  8.94it/s][A
+fold 1 greedy:  43%|████▎     | 268/618 [00:34<01:40,  3.50it/s][A
+fold 1 greedy:  44%|████▎     | 270/618 [00:34<01:18,  4.45it/s][A
+fold 1 greedy:  44%|████▍     | 272/618 [00:34<01:03,  5.49it/s][A
+fold 1 greedy:  44%|████▍     | 274/618 [00:35<00:52,  6.59it/s][A
+fold 1 greedy:  45%|████▍     | 276/618 [00:35<00:44,  7.64it/s][A
+fold 1 greedy:  45%|████▍     | 278/618 [00:35<00:39,  8.62it/s][A
+fold 1 greedy:  45%|████▌     | 280/618 [00:35<00:35,  9.41it/s][A
+fold 1 greedy:  46%|████▌     | 282/618 [00:35<00:33, 10.07it/s][A
+fold 1 greedy:  46%|████▌     | 284/618 [00:35<00:31, 10.64it/s][A
+fold 1 greedy:  46%|████▋     | 286/618 [00:36<00:29, 11.09it/s][A
+fold 1 greedy:  47%|████▋     | 288/618 [00:37<01:12,  4.56it/s][A
+fold 1 greedy:  47%|████▋     | 290/618 [00:37<00:58,  5.60it/s][A
+fold 1 greedy:  47%|████▋     | 292/618 [00:37<00:48,  6.71it/s][A
+fold 1 greedy:  48%|████▊     | 294/618 [00:37<00:41,  7.75it/s][A
+fold 1 greedy:  48%|████▊     | 296/618 [00:37<00:37,  8.68it/s][A
+fold 1 greedy:  48%|████▊     | 298/618 [00:37<00:33,  9.50it/s][A
+fold 1 greedy:  49%|████▊     | 300/618 [00:38<00:31, 10.19it/s][A
+fold 1 greedy:  49%|████▉     | 302/618 [00:38<00:29, 10.74it/s][A
+fold 1 greedy:  49%|████▉     | 304/618 [00:38<00:28, 11.16it/s][A
+fold 1 greedy:  50%|████▉     | 306/618 [00:38<00:27, 11.50it/s][A
+fold 1 greedy:  50%|████▉     | 308/618 [00:38<00:26, 11.69it/s][A
+fold 1 greedy:  50%|█████     | 310/618 [00:38<00:26, 11.81it/s][A
+fold 1 greedy:  50%|█████     | 312/618 [00:39<00:25, 11.93it/s][A
+fold 1 greedy:  51%|█████     | 314/618 [00:39<00:25, 12.09it/s][A
+fold 1 greedy:  51%|█████     | 316/618 [00:39<00:25, 12.04it/s][A
+fold 1 greedy:  51%|█████▏    | 318/618 [00:39<00:24, 12.08it/s][A
+fold 1 greedy:  52%|█████▏    | 320/618 [00:40<00:58,  5.05it/s][A
+fold 1 greedy:  52%|█████▏    | 322/618 [00:40<00:48,  6.13it/s][A
+fold 1 greedy:  52%|█████▏    | 324/618 [00:40<00:40,  7.22it/s][A
+fold 1 greedy:  53%|█████▎    | 326/618 [00:41<00:35,  8.20it/s][A
+fold 1 greedy:  53%|█████▎    | 328/618 [00:41<00:31,  9.11it/s][A
+fold 1 greedy:  53%|█████▎    | 330/618 [00:41<00:29,  9.83it/s][A
+fold 1 greedy:  54%|█████▎    | 332/618 [00:41<00:27, 10.46it/s][A
+fold 1 greedy:  54%|█████▍    | 334/618 [00:41<00:36,  7.85it/s][A
+fold 1 greedy:  54%|█████▍    | 336/618 [00:42<00:32,  8.80it/s][A
+fold 1 greedy:  55%|█████▍    | 338/618 [00:42<00:29,  9.60it/s][A
+fold 1 greedy:  55%|█████▌    | 340/618 [00:42<00:27, 10.19it/s][A
+fold 1 greedy:  55%|█████▌    | 342/618 [00:42<00:25, 10.76it/s][A
+fold 1 greedy:  56%|█████▌    | 344/618 [00:42<00:24, 11.16it/s][A
+fold 1 greedy:  56%|█████▌    | 346/618 [00:42<00:23, 11.42it/s][A
+fold 1 greedy:  56%|█████▋    | 348/618 [00:43<00:23, 11.69it/s][A
+fold 1 greedy:  57%|█████▋    | 350/618 [00:43<00:22, 11.87it/s][A
+fold 1 greedy:  57%|█████▋    | 352/618 [00:43<00:22, 11.96it/s][A
+fold 1 greedy:  57%|█████▋    | 354/618 [00:43<00:21, 12.09it/s][A
+fold 1 greedy:  58%|█████▊    | 356/618 [00:43<00:21, 12.18it/s][A
+fold 1 greedy:  58%|█████▊    | 358/618 [00:43<00:21, 12.17it/s][A
+fold 1 greedy:  58%|█████▊    | 360/618 [00:44<00:20, 12.29it/s][A
+fold 1 greedy:  59%|█████▊    | 362/618 [00:44<00:20, 12.26it/s][A
+fold 1 greedy:  59%|█████▉    | 364/618 [00:44<00:20, 12.23it/s][A
+fold 1 greedy:  59%|█████▉    | 366/618 [00:44<00:20, 12.29it/s][A
+fold 1 greedy:  60%|█████▉    | 368/618 [00:45<00:45,  5.53it/s][A
+fold 1 greedy:  60%|█████▉    | 369/618 [00:47<02:19,  1.78it/s][A
+fold 1 greedy:  60%|██████    | 371/618 [00:47<01:39,  2.49it/s][A
+fold 1 greedy:  60%|██████    | 373/618 [00:48<01:13,  3.35it/s][A
+fold 1 greedy:  61%|██████    | 374/618 [00:50<02:40,  1.52it/s][A
+fold 1 greedy:  61%|██████    | 375/618 [00:51<03:12,  1.26it/s][A
+fold 1 greedy:  61%|██████    | 377/618 [00:51<02:06,  1.90it/s][A
+fold 1 greedy:  61%|██████▏   | 379/618 [00:51<01:28,  2.70it/s][A
+fold 1 greedy:  62%|██████▏   | 381/618 [00:52<01:05,  3.64it/s][A
+fold 1 greedy:  62%|██████▏   | 383/618 [00:52<00:50,  4.70it/s][A
+fold 1 greedy:  62%|██████▏   | 385/618 [00:52<00:39,  5.83it/s][A
+fold 1 greedy:  63%|██████▎   | 387/618 [00:52<00:33,  6.98it/s][A
+fold 1 greedy:  63%|██████▎   | 389/618 [00:52<00:28,  8.06it/s][A
+fold 1 greedy:  63%|██████▎   | 391/618 [00:52<00:25,  9.02it/s][A
+fold 1 greedy:  64%|██████▎   | 393/618 [00:53<00:22,  9.82it/s][A
+fold 1 greedy:  64%|██████▍   | 395/618 [00:53<00:21, 10.42it/s][A
+fold 1 greedy:  64%|██████▍   | 397/618 [00:53<00:20, 10.95it/s][A
+fold 1 greedy:  65%|██████▍   | 399/618 [00:53<00:19, 11.33it/s][A
+fold 1 greedy:  65%|██████▍   | 401/618 [00:53<00:18, 11.61it/s][A
+fold 1 greedy:  65%|██████▌   | 403/618 [00:53<00:18, 11.79it/s][A
+fold 1 greedy:  66%|██████▌   | 405/618 [00:54<00:17, 11.99it/s][A
+fold 1 greedy:  66%|██████▌   | 407/618 [00:54<00:17, 12.10it/s][A
+fold 1 greedy:  66%|██████▌   | 409/618 [00:54<00:17, 12.09it/s][A
+fold 1 greedy:  67%|██████▋   | 411/618 [00:54<00:17, 12.12it/s][A
+fold 1 greedy:  67%|██████▋   | 413/618 [00:55<00:44,  4.59it/s][A
+fold 1 greedy:  67%|██████▋   | 415/618 [00:55<00:35,  5.64it/s][A
+fold 1 greedy:  67%|██████▋   | 417/618 [00:55<00:29,  6.74it/s][A
+fold 1 greedy:  68%|██████▊   | 419/618 [00:56<00:25,  7.78it/s][A
+fold 1 greedy:  68%|██████▊   | 421/618 [00:56<00:22,  8.75it/s][A
+fold 1 greedy:  68%|██████▊   | 423/618 [00:56<00:20,  9.54it/s][A
+fold 1 greedy:  69%|██████▉   | 425/618 [00:57<00:40,  4.78it/s][A
+fold 1 greedy:  69%|██████▉   | 427/618 [00:57<00:32,  5.85it/s][A
+fold 1 greedy:  69%|██████▉   | 429/618 [00:57<00:27,  6.96it/s][A
+fold 1 greedy:  70%|██████▉   | 431/618 [00:58<00:53,  3.52it/s][A
+fold 1 greedy:  70%|███████   | 433/618 [00:58<00:41,  4.49it/s][A
+fold 1 greedy:  70%|███████   | 435/618 [00:59<00:32,  5.55it/s][A
+fold 1 greedy:  71%|███████   | 437/618 [00:59<00:27,  6.63it/s][A
+fold 1 greedy:  71%|███████   | 439/618 [00:59<00:23,  7.68it/s][A
+fold 1 greedy:  71%|███████▏  | 441/618 [00:59<00:20,  8.68it/s][A
+fold 1 greedy:  72%|███████▏  | 443/618 [00:59<00:18,  9.49it/s][A
+fold 1 greedy:  72%|███████▏  | 445/618 [00:59<00:17, 10.16it/s][A
+fold 1 greedy:  72%|███████▏  | 447/618 [01:00<00:16, 10.63it/s][A
+fold 1 greedy:  73%|███████▎  | 449/618 [01:00<00:15, 11.09it/s][A
+fold 1 greedy:  73%|███████▎  | 451/618 [01:00<00:14, 11.41it/s][A
+fold 1 greedy:  73%|███████▎  | 453/618 [01:00<00:14, 11.70it/s][A
+fold 1 greedy:  74%|███████▎  | 455/618 [01:02<00:48,  3.39it/s][A
+fold 1 greedy:  74%|███████▍  | 457/618 [01:02<00:37,  4.31it/s][A
+fold 1 greedy:  74%|███████▍  | 459/618 [01:02<00:29,  5.36it/s][A
+fold 1 greedy:  75%|███████▍  | 461/618 [01:02<00:24,  6.46it/s][A
+fold 1 greedy:  75%|███████▍  | 463/618 [01:02<00:20,  7.53it/s][A
+fold 1 greedy:  75%|███████▌  | 465/618 [01:03<00:17,  8.52it/s][A
+fold 1 greedy:  76%|███████▌  | 467/618 [01:03<00:16,  9.32it/s][A
+fold 1 greedy:  76%|███████▌  | 469/618 [01:03<00:14, 10.10it/s][A
+fold 1 greedy:  76%|███████▌  | 471/618 [01:03<00:13, 10.69it/s][A
+fold 1 greedy:  77%|███████▋  | 473/618 [01:04<00:31,  4.61it/s][A
+fold 1 greedy:  77%|███████▋  | 474/618 [01:05<00:49,  2.92it/s][A
+fold 1 greedy:  77%|███████▋  | 475/618 [01:06<01:02,  2.30it/s][A
+fold 1 greedy:  77%|███████▋  | 477/618 [01:06<00:43,  3.27it/s][A
+fold 1 greedy:  78%|███████▊  | 479/618 [01:06<00:31,  4.37it/s][A
+fold 1 greedy:  78%|███████▊  | 481/618 [01:06<00:24,  5.54it/s][A
+fold 1 greedy:  78%|███████▊  | 483/618 [01:06<00:20,  6.73it/s][A
+fold 1 greedy:  78%|███████▊  | 485/618 [01:07<00:17,  7.82it/s][A
+fold 1 greedy:  79%|███████▉  | 487/618 [01:07<00:14,  8.77it/s][A
+fold 1 greedy:  79%|███████▉  | 489/618 [01:07<00:13,  9.57it/s][A
+fold 1 greedy:  79%|███████▉  | 491/618 [01:07<00:17,  7.47it/s][A
+fold 1 greedy:  80%|███████▉  | 493/618 [01:07<00:14,  8.41it/s][A
+fold 1 greedy:  80%|████████  | 495/618 [01:08<00:13,  9.28it/s][A
+fold 1 greedy:  80%|████████  | 497/618 [01:08<00:12,  9.96it/s][A
+fold 1 greedy:  81%|████████  | 499/618 [01:09<00:35,  3.35it/s][A
+fold 1 greedy:  81%|████████  | 501/618 [01:09<00:27,  4.29it/s][A
+fold 1 greedy:  81%|████████▏ | 503/618 [01:10<00:21,  5.35it/s][A
+fold 1 greedy:  82%|████████▏ | 505/618 [01:10<00:25,  4.40it/s][A
+fold 1 greedy:  82%|████████▏ | 507/618 [01:10<00:20,  5.45it/s][A
+fold 1 greedy:  82%|████████▏ | 509/618 [01:11<00:16,  6.52it/s][A
+fold 1 greedy:  83%|████████▎ | 511/618 [01:11<00:14,  7.60it/s][A
+fold 1 greedy:  83%|████████▎ | 513/618 [01:11<00:12,  8.52it/s][A
+fold 1 greedy:  83%|████████▎ | 515/618 [01:11<00:11,  9.36it/s][A
+fold 1 greedy:  84%|████████▎ | 517/618 [01:11<00:10, 10.05it/s][A
+fold 1 greedy:  84%|████████▍ | 519/618 [01:11<00:09, 10.64it/s][A
+fold 1 greedy:  84%|████████▍ | 521/618 [01:12<00:08, 11.08it/s][A
+fold 1 greedy:  85%|████████▍ | 523/618 [01:12<00:11,  8.07it/s][A
+fold 1 greedy:  85%|████████▍ | 525/618 [01:12<00:10,  8.98it/s][A
+fold 1 greedy:  85%|████████▌ | 527/618 [01:12<00:09,  9.80it/s][A
+fold 1 greedy:  86%|████████▌ | 529/618 [01:12<00:08, 10.38it/s][A
+fold 1 greedy:  86%|████████▌ | 531/618 [01:13<00:07, 10.92it/s][A
+fold 1 greedy:  86%|████████▌ | 533/618 [01:13<00:07, 11.15it/s][A
+fold 1 greedy:  87%|████████▋ | 535/618 [01:13<00:07, 11.52it/s][A
+fold 1 greedy:  87%|████████▋ | 537/618 [01:14<00:16,  4.89it/s][A
+fold 1 greedy:  87%|████████▋ | 538/618 [01:16<00:42,  1.89it/s][A
+fold 1 greedy:  87%|████████▋ | 540/618 [01:16<00:29,  2.64it/s][A
+fold 1 greedy:  88%|████████▊ | 542/618 [01:16<00:21,  3.53it/s][A
+fold 1 greedy:  88%|████████▊ | 544/618 [01:16<00:16,  4.56it/s][A
+fold 1 greedy:  88%|████████▊ | 546/618 [01:17<00:12,  5.68it/s][A
+fold 1 greedy:  89%|████████▊ | 548/618 [01:17<00:10,  6.80it/s][A
+fold 1 greedy:  89%|████████▉ | 550/618 [01:17<00:08,  7.85it/s][A
+fold 1 greedy:  89%|████████▉ | 552/618 [01:17<00:07,  8.80it/s][A
+fold 1 greedy:  90%|████████▉ | 554/618 [01:17<00:06,  9.66it/s][A
+fold 1 greedy:  90%|████████▉ | 556/618 [01:17<00:05, 10.35it/s][A
+fold 1 greedy:  90%|█████████ | 558/618 [01:18<00:05, 10.90it/s][A
+fold 1 greedy:  91%|█████████ | 560/618 [01:18<00:05, 11.23it/s][A
+fold 1 greedy:  91%|█████████ | 562/618 [01:18<00:04, 11.45it/s][A
+fold 1 greedy:  91%|█████████▏| 564/618 [01:18<00:04, 11.65it/s][A
+fold 1 greedy:  92%|█████████▏| 566/618 [01:18<00:04, 11.86it/s][A
+fold 1 greedy:  92%|█████████▏| 568/618 [01:18<00:04, 12.01it/s][A
+fold 1 greedy:  92%|█████████▏| 570/618 [01:19<00:04, 12.00it/s][A
+fold 1 greedy:  93%|█████████▎| 572/618 [01:19<00:03, 12.06it/s][A
+fold 1 greedy:  93%|█████████▎| 574/618 [01:19<00:03, 12.10it/s][A
+fold 1 greedy:  93%|█████████▎| 576/618 [01:20<00:11,  3.56it/s][A
+fold 1 greedy:  94%|█████████▎| 578/618 [01:21<00:08,  4.49it/s][A
+fold 1 greedy:  94%|█████████▍| 580/618 [01:21<00:06,  5.55it/s][A
+fold 1 greedy:  94%|█████████▍| 582/618 [01:21<00:05,  6.65it/s][A
+fold 1 greedy:  94%|█████████▍| 584/618 [01:21<00:04,  7.68it/s][A
+fold 1 greedy:  95%|█████████▍| 586/618 [01:21<00:03,  8.62it/s][A
+fold 1 greedy:  95%|█████████▌| 588/618 [01:21<00:03,  9.41it/s][A
+fold 1 greedy:  95%|█████████▌| 590/618 [01:22<00:02, 10.09it/s][A
+fold 1 greedy:  96%|█████████▌| 592/618 [01:22<00:02, 10.70it/s][A
+fold 1 greedy:  96%|█████████▌| 594/618 [01:22<00:02, 11.12it/s][A
+fold 1 greedy:  96%|█████████▋| 596/618 [01:22<00:01, 11.46it/s][A
+fold 1 greedy:  97%|█████████▋| 598/618 [01:22<00:01, 11.63it/s][A
+fold 1 greedy:  97%|█████████▋| 600/618 [01:22<00:01, 11.84it/s][A
+fold 1 greedy:  97%|█████████▋| 602/618 [01:23<00:01, 11.98it/s][A
+fold 1 greedy:  98%|█████████▊| 604/618 [01:23<00:01, 12.06it/s][A
+fold 1 greedy:  98%|█████████▊| 606/618 [01:23<00:00, 12.12it/s][A
+fold 1 greedy:  98%|█████████▊| 608/618 [01:23<00:00, 12.16it/s][A
+fold 1 greedy:  99%|█████████▊| 610/618 [01:23<00:00, 12.17it/s][A
+fold 1 greedy:  99%|█████████▉| 612/618 [01:23<00:00, 12.11it/s][A
+fold 1 greedy:  99%|█████████▉| 614/618 [01:24<00:00, 12.18it/s][A
+fold 1 greedy: 100%|█████████▉| 616/618 [01:24<00:00, 12.19it/s][A
+fold 1 greedy: 100%|██████████| 618/618 [01:24<00:00, 12.24it/s][Afold 1 greedy: 100%|██████████| 618/618 [01:24<00:00,  7.33it/s]
+ 40%|████      | 2/5 [04:16<06:01, 120.41s/it]
+fold 2 greedy:   0%|          | 0/618 [00:00<?, ?it/s][A
+fold 2 greedy:   0%|          | 2/618 [00:00<00:50, 12.18it/s][A
+fold 2 greedy:   1%|          | 4/618 [00:00<00:50, 12.24it/s][A
+fold 2 greedy:   1%|          | 6/618 [00:00<00:49, 12.29it/s][A
+fold 2 greedy:   1%|▏         | 8/618 [00:00<00:49, 12.27it/s][A
+fold 2 greedy:   2%|▏         | 10/618 [00:00<00:49, 12.21it/s][A
+fold 2 greedy:   2%|▏         | 12/618 [00:00<00:49, 12.19it/s][A
+fold 2 greedy:   2%|▏         | 14/618 [00:01<00:49, 12.20it/s][A
+fold 2 greedy:   3%|▎         | 16/618 [00:01<00:49, 12.23it/s][A
+fold 2 greedy:   3%|▎         | 18/618 [00:01<00:49, 12.17it/s][A
+fold 2 greedy:   3%|▎         | 20/618 [00:01<00:49, 12.19it/s][A
+fold 2 greedy:   4%|▎         | 22/618 [00:01<00:48, 12.21it/s][A
+fold 2 greedy:   4%|▍         | 24/618 [00:02<02:17,  4.33it/s][A
+fold 2 greedy:   4%|▍         | 26/618 [00:03<01:50,  5.37it/s][A
+fold 2 greedy:   5%|▍         | 28/618 [00:03<01:31,  6.44it/s][A
+fold 2 greedy:   5%|▍         | 30/618 [00:03<01:18,  7.47it/s][A
+fold 2 greedy:   5%|▌         | 32/618 [00:04<02:05,  4.66it/s][A
+fold 2 greedy:   6%|▌         | 34/618 [00:04<01:41,  5.73it/s][A
+fold 2 greedy:   6%|▌         | 36/618 [00:04<01:25,  6.80it/s][A
+fold 2 greedy:   6%|▌         | 38/618 [00:04<01:13,  7.84it/s][A
+fold 2 greedy:   6%|▋         | 40/618 [00:04<01:05,  8.81it/s][A
+fold 2 greedy:   7%|▋         | 42/618 [00:06<03:05,  3.10it/s][A
+fold 2 greedy:   7%|▋         | 44/618 [00:06<02:24,  3.98it/s][A
+fold 2 greedy:   7%|▋         | 46/618 [00:06<01:54,  5.00it/s][A
+fold 2 greedy:   8%|▊         | 48/618 [00:07<01:33,  6.08it/s][A
+fold 2 greedy:   8%|▊         | 50/618 [00:07<01:19,  7.16it/s][A
+fold 2 greedy:   8%|▊         | 52/618 [00:07<01:09,  8.18it/s][A
+fold 2 greedy:   9%|▊         | 54/618 [00:07<01:02,  9.08it/s][A
+fold 2 greedy:   9%|▉         | 56/618 [00:07<00:57,  9.82it/s][A
+fold 2 greedy:   9%|▉         | 58/618 [00:07<00:53, 10.46it/s][A
+fold 2 greedy:  10%|▉         | 60/618 [00:08<02:06,  4.42it/s][A
+fold 2 greedy:  10%|█         | 62/618 [00:09<01:41,  5.47it/s][A
+fold 2 greedy:  10%|█         | 64/618 [00:09<01:24,  6.56it/s][A
+fold 2 greedy:  11%|█         | 66/618 [00:09<01:12,  7.58it/s][A
+fold 2 greedy:  11%|█         | 68/618 [00:09<01:04,  8.58it/s][A
+fold 2 greedy:  11%|█▏        | 70/618 [00:09<00:58,  9.30it/s][A
+fold 2 greedy:  12%|█▏        | 72/618 [00:09<00:54,  9.97it/s][A
+fold 2 greedy:  12%|█▏        | 74/618 [00:10<00:51, 10.47it/s][A
+fold 2 greedy:  12%|█▏        | 76/618 [00:10<00:49, 10.93it/s][A
+fold 2 greedy:  13%|█▎        | 78/618 [00:10<00:48, 11.21it/s][A
+fold 2 greedy:  13%|█▎        | 80/618 [00:10<00:46, 11.50it/s][A
+fold 2 greedy:  13%|█▎        | 82/618 [00:10<00:45, 11.70it/s][A
+fold 2 greedy:  14%|█▎        | 84/618 [00:10<00:45, 11.82it/s][A
+fold 2 greedy:  14%|█▍        | 86/618 [00:11<00:44, 11.93it/s][A
+fold 2 greedy:  14%|█▍        | 88/618 [00:11<00:44, 12.03it/s][A
+fold 2 greedy:  15%|█▍        | 90/618 [00:11<00:43, 12.07it/s][A
+fold 2 greedy:  15%|█▍        | 92/618 [00:11<00:43, 12.02it/s][A
+fold 2 greedy:  15%|█▌        | 94/618 [00:11<00:43, 12.12it/s][A
+fold 2 greedy:  16%|█▌        | 96/618 [00:11<00:43, 12.09it/s][A
+fold 2 greedy:  16%|█▌        | 98/618 [00:13<03:03,  2.84it/s][A
+fold 2 greedy:  16%|█▌        | 100/618 [00:14<02:20,  3.69it/s][A
+fold 2 greedy:  17%|█▋        | 102/618 [00:14<01:50,  4.68it/s][A
+fold 2 greedy:  17%|█▋        | 104/618 [00:14<01:29,  5.75it/s][A
+fold 2 greedy:  17%|█▋        | 106/618 [00:14<01:14,  6.83it/s][A
+fold 2 greedy:  17%|█▋        | 108/618 [00:14<01:04,  7.87it/s][A
+fold 2 greedy:  18%|█▊        | 110/618 [00:14<00:57,  8.84it/s][A
+fold 2 greedy:  18%|█▊        | 112/618 [00:14<00:52,  9.63it/s][A
+fold 2 greedy:  18%|█▊        | 114/618 [00:15<00:48, 10.29it/s][A
+fold 2 greedy:  19%|█▉        | 116/618 [00:15<00:46, 10.80it/s][A
+fold 2 greedy:  19%|█▉        | 118/618 [00:15<00:44, 11.22it/s][A
+fold 2 greedy:  19%|█▉        | 120/618 [00:15<00:43, 11.55it/s][A
+fold 2 greedy:  20%|█▉        | 122/618 [00:15<00:42, 11.74it/s][A
+fold 2 greedy:  20%|██        | 124/618 [00:15<00:41, 11.81it/s][A
+fold 2 greedy:  20%|██        | 126/618 [00:17<02:01,  4.04it/s][A
+fold 2 greedy:  21%|██        | 128/618 [00:17<01:36,  5.06it/s][A
+fold 2 greedy:  21%|██        | 130/618 [00:17<01:19,  6.15it/s][A
+fold 2 greedy:  21%|██▏       | 132/618 [00:17<01:07,  7.22it/s][A
+fold 2 greedy:  22%|██▏       | 134/618 [00:17<00:58,  8.22it/s][A
+fold 2 greedy:  22%|██▏       | 136/618 [00:18<00:52,  9.13it/s][A
+fold 2 greedy:  22%|██▏       | 138/618 [00:18<00:48,  9.87it/s][A
+fold 2 greedy:  23%|██▎       | 140/618 [00:20<02:52,  2.76it/s][A
+fold 2 greedy:  23%|██▎       | 142/618 [00:20<02:12,  3.59it/s][A
+fold 2 greedy:  23%|██▎       | 144/618 [00:20<01:44,  4.55it/s][A
+fold 2 greedy:  24%|██▎       | 146/618 [00:20<01:24,  5.59it/s][A
+fold 2 greedy:  24%|██▍       | 148/618 [00:20<01:10,  6.67it/s][A
+fold 2 greedy:  24%|██▍       | 150/618 [00:20<01:00,  7.74it/s][A
+fold 2 greedy:  25%|██▍       | 152/618 [00:21<00:53,  8.72it/s][A
+fold 2 greedy:  25%|██▍       | 154/618 [00:21<00:48,  9.54it/s][A
+fold 2 greedy:  25%|██▌       | 156/618 [00:21<00:45, 10.18it/s][A
+fold 2 greedy:  26%|██▌       | 158/618 [00:21<00:42, 10.73it/s][A
+fold 2 greedy:  26%|██▌       | 160/618 [00:21<00:41, 11.10it/s][A
+fold 2 greedy:  26%|██▌       | 162/618 [00:21<00:39, 11.44it/s][A
+fold 2 greedy:  27%|██▋       | 164/618 [00:22<00:39, 11.62it/s][A
+fold 2 greedy:  27%|██▋       | 166/618 [00:22<00:38, 11.81it/s][A
+fold 2 greedy:  27%|██▋       | 168/618 [00:22<00:37, 11.95it/s][A
+fold 2 greedy:  28%|██▊       | 170/618 [00:22<00:37, 12.01it/s][A
+fold 2 greedy:  28%|██▊       | 172/618 [00:22<00:36, 12.08it/s][A
+fold 2 greedy:  28%|██▊       | 174/618 [00:22<00:37, 11.99it/s][A
+fold 2 greedy:  28%|██▊       | 176/618 [00:24<02:13,  3.32it/s][A
+fold 2 greedy:  29%|██▉       | 178/618 [00:24<01:43,  4.24it/s][A
+fold 2 greedy:  29%|██▉       | 180/618 [00:24<01:23,  5.27it/s][A
+fold 2 greedy:  29%|██▉       | 182/618 [00:25<01:08,  6.35it/s][A
+fold 2 greedy:  30%|██▉       | 184/618 [00:25<00:58,  7.43it/s][A
+fold 2 greedy:  30%|███       | 186/618 [00:25<00:51,  8.40it/s][A
+fold 2 greedy:  30%|███       | 188/618 [00:25<00:46,  9.26it/s][A
+fold 2 greedy:  31%|███       | 190/618 [00:25<00:42, 10.00it/s][A
+fold 2 greedy:  31%|███       | 192/618 [00:25<00:40, 10.60it/s][A
+fold 2 greedy:  31%|███▏      | 194/618 [00:26<00:38, 11.04it/s][A
+fold 2 greedy:  32%|███▏      | 196/618 [00:26<00:43,  9.67it/s][A
+fold 2 greedy:  32%|███▏      | 198/618 [00:26<00:40, 10.29it/s][A
+fold 2 greedy:  32%|███▏      | 200/618 [00:26<00:38, 10.79it/s][A
+fold 2 greedy:  33%|███▎      | 202/618 [00:26<00:37, 11.17it/s][A
+fold 2 greedy:  33%|███▎      | 204/618 [00:26<00:36, 11.38it/s][A
+fold 2 greedy:  33%|███▎      | 206/618 [00:27<00:35, 11.56it/s][A
+fold 2 greedy:  34%|███▎      | 208/618 [00:27<00:35, 11.55it/s][A
+fold 2 greedy:  34%|███▍      | 210/618 [00:29<02:13,  3.07it/s][A
+fold 2 greedy:  34%|███▍      | 212/618 [00:29<01:42,  3.95it/s][A
+fold 2 greedy:  35%|███▍      | 214/618 [00:29<01:21,  4.95it/s][A
+fold 2 greedy:  35%|███▍      | 216/618 [00:29<01:06,  6.03it/s][A
+fold 2 greedy:  35%|███▌      | 218/618 [00:29<00:56,  7.13it/s][A
+fold 2 greedy:  36%|███▌      | 220/618 [00:29<00:48,  8.14it/s][A
+fold 2 greedy:  36%|███▌      | 222/618 [00:30<00:43,  9.03it/s][A
+fold 2 greedy:  36%|███▌      | 224/618 [00:30<00:40,  9.81it/s][A
+fold 2 greedy:  37%|███▋      | 226/618 [00:31<01:52,  3.49it/s][A
+fold 2 greedy:  37%|███▋      | 228/618 [00:31<01:27,  4.45it/s][A
+fold 2 greedy:  37%|███▋      | 230/618 [00:31<01:10,  5.51it/s][A
+fold 2 greedy:  38%|███▊      | 232/618 [00:33<02:27,  2.62it/s][A
+fold 2 greedy:  38%|███▊      | 234/618 [00:33<01:52,  3.43it/s][A
+fold 2 greedy:  38%|███▊      | 236/618 [00:33<01:27,  4.37it/s][A
+fold 2 greedy:  39%|███▊      | 238/618 [00:34<01:10,  5.42it/s][A
+fold 2 greedy:  39%|███▉      | 240/618 [00:34<00:58,  6.49it/s][A
+fold 2 greedy:  39%|███▉      | 242/618 [00:34<00:50,  7.52it/s][A
+fold 2 greedy:  39%|███▉      | 244/618 [00:34<00:43,  8.50it/s][A
+fold 2 greedy:  40%|███▉      | 246/618 [00:34<00:40,  9.28it/s][A
+fold 2 greedy:  40%|████      | 248/618 [00:34<00:37,  9.97it/s][A
+fold 2 greedy:  40%|████      | 250/618 [00:35<00:34, 10.56it/s][A
+fold 2 greedy:  41%|████      | 252/618 [00:35<00:33, 11.00it/s][A
+fold 2 greedy:  41%|████      | 254/618 [00:35<00:32, 11.34it/s][A
+fold 2 greedy:  41%|████▏     | 256/618 [00:35<00:31, 11.53it/s][A
+fold 2 greedy:  42%|████▏     | 258/618 [00:35<00:30, 11.75it/s][A
+fold 2 greedy:  42%|████▏     | 260/618 [00:35<00:30, 11.82it/s][A
+fold 2 greedy:  42%|████▏     | 262/618 [00:36<00:29, 12.01it/s][A
+fold 2 greedy:  43%|████▎     | 264/618 [00:36<00:29, 12.10it/s][A
+fold 2 greedy:  43%|████▎     | 266/618 [00:36<00:29, 12.00it/s][A
+fold 2 greedy:  43%|████▎     | 268/618 [00:36<00:29, 11.99it/s][A
+fold 2 greedy:  44%|████▎     | 270/618 [00:36<00:28, 12.04it/s][A
+fold 2 greedy:  44%|████▍     | 272/618 [00:36<00:28, 12.03it/s][A
+fold 2 greedy:  44%|████▍     | 274/618 [00:37<00:28, 12.03it/s][A
+fold 2 greedy:  45%|████▍     | 276/618 [00:37<00:28, 12.05it/s][A
+fold 2 greedy:  45%|████▍     | 278/618 [00:37<00:28, 12.08it/s][A
+fold 2 greedy:  45%|████▌     | 280/618 [00:37<00:28, 11.92it/s][A
+fold 2 greedy:  46%|████▌     | 282/618 [00:37<00:28, 11.98it/s][A
+fold 2 greedy:  46%|████▌     | 284/618 [00:37<00:27, 12.01it/s][A
+fold 2 greedy:  46%|████▋     | 286/618 [00:38<00:27, 12.07it/s][A
+fold 2 greedy:  47%|████▋     | 288/618 [00:38<00:27, 12.10it/s][A
+fold 2 greedy:  47%|████▋     | 290/618 [00:39<00:54,  6.03it/s][A
+fold 2 greedy:  47%|████▋     | 292/618 [00:39<00:45,  7.11it/s][A
+fold 2 greedy:  48%|████▊     | 294/618 [00:39<00:39,  8.13it/s][A
+fold 2 greedy:  48%|████▊     | 296/618 [00:39<00:35,  8.99it/s][A
+fold 2 greedy:  48%|████▊     | 298/618 [00:39<00:32,  9.77it/s][A
+fold 2 greedy:  49%|████▊     | 300/618 [00:39<00:30, 10.37it/s][A
+fold 2 greedy:  49%|████▉     | 302/618 [00:40<00:29, 10.84it/s][A
+fold 2 greedy:  49%|████▉     | 304/618 [00:40<00:28, 11.20it/s][A
+fold 2 greedy:  50%|████▉     | 306/618 [00:40<00:27, 11.51it/s][A
+fold 2 greedy:  50%|████▉     | 308/618 [00:40<00:26, 11.73it/s][A
+fold 2 greedy:  50%|█████     | 310/618 [00:40<00:26, 11.78it/s][A
+fold 2 greedy:  50%|█████     | 312/618 [00:40<00:25, 11.87it/s][A
+fold 2 greedy:  51%|█████     | 314/618 [00:40<00:25, 11.95it/s][A
+fold 2 greedy:  51%|█████     | 316/618 [00:41<00:25, 11.95it/s][A
+fold 2 greedy:  51%|█████▏    | 318/618 [00:41<00:24, 12.04it/s][A
+fold 2 greedy:  52%|█████▏    | 320/618 [00:41<00:24, 12.05it/s][A
+fold 2 greedy:  52%|█████▏    | 322/618 [00:41<00:24, 12.01it/s][A
+fold 2 greedy:  52%|█████▏    | 324/618 [00:41<00:24, 12.01it/s][A
+fold 2 greedy:  53%|█████▎    | 326/618 [00:41<00:24, 12.01it/s][A
+fold 2 greedy:  53%|█████▎    | 328/618 [00:42<00:24, 12.01it/s][A
+fold 2 greedy:  53%|█████▎    | 330/618 [00:42<00:23, 12.07it/s][A
+fold 2 greedy:  54%|█████▎    | 332/618 [00:42<00:23, 12.12it/s][A
+fold 2 greedy:  54%|█████▍    | 334/618 [00:42<00:23, 12.05it/s][A
+fold 2 greedy:  54%|█████▍    | 336/618 [00:44<01:55,  2.44it/s][A
+fold 2 greedy:  55%|█████▍    | 338/618 [00:45<01:27,  3.21it/s][A
+fold 2 greedy:  55%|█████▌    | 340/618 [00:45<01:07,  4.12it/s][A
+fold 2 greedy:  55%|█████▌    | 342/618 [00:45<00:53,  5.16it/s][A
+fold 2 greedy:  56%|█████▌    | 344/618 [00:45<00:43,  6.23it/s][A
+fold 2 greedy:  56%|█████▌    | 346/618 [00:45<00:37,  7.30it/s][A
+fold 2 greedy:  56%|█████▋    | 348/618 [00:45<00:32,  8.24it/s][A
+fold 2 greedy:  57%|█████▋    | 350/618 [00:46<00:29,  9.14it/s][A
+fold 2 greedy:  57%|█████▋    | 352/618 [00:46<00:26,  9.88it/s][A
+fold 2 greedy:  57%|█████▋    | 354/618 [00:46<00:25, 10.49it/s][A
+fold 2 greedy:  58%|█████▊    | 356/618 [00:46<00:23, 10.93it/s][A
+fold 2 greedy:  58%|█████▊    | 358/618 [00:46<00:23, 11.30it/s][A
+fold 2 greedy:  58%|█████▊    | 360/618 [00:47<00:31,  8.19it/s][A
+fold 2 greedy:  59%|█████▊    | 362/618 [00:47<00:28,  9.09it/s][A
+fold 2 greedy:  59%|█████▉    | 364/618 [00:47<00:25,  9.89it/s][A
+fold 2 greedy:  59%|█████▉    | 366/618 [00:47<00:24, 10.46it/s][A
+fold 2 greedy:  60%|█████▉    | 368/618 [00:47<00:22, 10.93it/s][A
+fold 2 greedy:  60%|█████▉    | 370/618 [00:48<00:22, 11.26it/s][A
+fold 2 greedy:  60%|██████    | 372/618 [00:48<00:21, 11.58it/s][A
+fold 2 greedy:  61%|██████    | 374/618 [00:48<00:20, 11.75it/s][A
+fold 2 greedy:  61%|██████    | 376/618 [00:48<00:20, 11.91it/s][A
+fold 2 greedy:  61%|██████    | 378/618 [00:48<00:19, 12.03it/s][A
+fold 2 greedy:  61%|██████▏   | 380/618 [00:48<00:19, 12.08it/s][A
+fold 2 greedy:  62%|██████▏   | 382/618 [00:49<00:19, 12.15it/s][A
+fold 2 greedy:  62%|██████▏   | 384/618 [00:49<00:19, 12.18it/s][A
+fold 2 greedy:  62%|██████▏   | 386/618 [00:49<00:19, 12.11it/s][A
+fold 2 greedy:  63%|██████▎   | 388/618 [00:49<00:18, 12.11it/s][A
+fold 2 greedy:  63%|██████▎   | 390/618 [00:49<00:18, 12.12it/s][A
+fold 2 greedy:  63%|██████▎   | 392/618 [00:51<01:11,  3.16it/s][A
+fold 2 greedy:  64%|██████▍   | 394/618 [00:52<01:41,  2.21it/s][A
+fold 2 greedy:  64%|██████▍   | 396/618 [00:53<01:15,  2.93it/s][A
+fold 2 greedy:  64%|██████▍   | 398/618 [00:53<00:57,  3.80it/s][A
+fold 2 greedy:  65%|██████▍   | 400/618 [00:53<00:45,  4.78it/s][A
+fold 2 greedy:  65%|██████▌   | 402/618 [00:53<00:36,  5.85it/s][A
+fold 2 greedy:  65%|██████▌   | 404/618 [00:53<00:30,  6.93it/s][A
+fold 2 greedy:  66%|██████▌   | 406/618 [00:53<00:26,  7.99it/s][A
+fold 2 greedy:  66%|██████▌   | 408/618 [00:54<00:23,  8.92it/s][A
+fold 2 greedy:  66%|██████▋   | 410/618 [00:54<00:21,  9.71it/s][A
+fold 2 greedy:  67%|██████▋   | 412/618 [00:54<00:19, 10.36it/s][A
+fold 2 greedy:  67%|██████▋   | 414/618 [00:54<00:18, 10.86it/s][A
+fold 2 greedy:  67%|██████▋   | 416/618 [00:54<00:17, 11.28it/s][A
+fold 2 greedy:  68%|██████▊   | 418/618 [00:54<00:17, 11.53it/s][A
+fold 2 greedy:  68%|██████▊   | 420/618 [00:55<00:16, 11.70it/s][A
+fold 2 greedy:  68%|██████▊   | 422/618 [00:55<00:16, 11.82it/s][A
+fold 2 greedy:  69%|██████▊   | 424/618 [00:55<00:16, 11.59it/s][A
+fold 2 greedy:  69%|██████▉   | 426/618 [00:55<00:16, 11.76it/s][A
+fold 2 greedy:  69%|██████▉   | 428/618 [00:55<00:15, 11.93it/s][A
+fold 2 greedy:  70%|██████▉   | 430/618 [00:55<00:15, 11.96it/s][A
+fold 2 greedy:  70%|██████▉   | 432/618 [00:56<00:37,  4.93it/s][A
+fold 2 greedy:  70%|███████   | 434/618 [00:57<00:30,  5.96it/s][A
+fold 2 greedy:  71%|███████   | 436/618 [00:58<00:53,  3.41it/s][A
+fold 2 greedy:  71%|███████   | 438/618 [00:58<00:41,  4.36it/s][A
+fold 2 greedy:  71%|███████   | 440/618 [00:58<00:32,  5.40it/s][A
+fold 2 greedy:  72%|███████▏  | 442/618 [00:58<00:27,  6.47it/s][A
+fold 2 greedy:  72%|███████▏  | 444/618 [00:58<00:23,  7.53it/s][A
+fold 2 greedy:  72%|███████▏  | 446/618 [00:59<00:20,  8.54it/s][A
+fold 2 greedy:  72%|███████▏  | 448/618 [00:59<00:18,  9.33it/s][A
+fold 2 greedy:  73%|███████▎  | 450/618 [00:59<00:16, 10.06it/s][A
+fold 2 greedy:  73%|███████▎  | 452/618 [00:59<00:15, 10.62it/s][A
+fold 2 greedy:  73%|███████▎  | 454/618 [00:59<00:14, 11.05it/s][A
+fold 2 greedy:  74%|███████▍  | 456/618 [00:59<00:14, 11.36it/s][A
+fold 2 greedy:  74%|███████▍  | 458/618 [00:59<00:13, 11.58it/s][A
+fold 2 greedy:  74%|███████▍  | 460/618 [01:00<00:13, 11.75it/s][A
+fold 2 greedy:  75%|███████▍  | 462/618 [01:00<00:13, 11.86it/s][A
+fold 2 greedy:  75%|███████▌  | 464/618 [01:00<00:12, 11.97it/s][A
+fold 2 greedy:  75%|███████▌  | 466/618 [01:00<00:12, 12.02it/s][A
+fold 2 greedy:  76%|███████▌  | 468/618 [01:00<00:12, 12.09it/s][A
+fold 2 greedy:  76%|███████▌  | 470/618 [01:00<00:12, 12.11it/s][A
+fold 2 greedy:  76%|███████▋  | 472/618 [01:01<00:12, 12.14it/s][A
+fold 2 greedy:  77%|███████▋  | 474/618 [01:01<00:11, 12.18it/s][A
+fold 2 greedy:  77%|███████▋  | 476/618 [01:01<00:11, 12.09it/s][A
+fold 2 greedy:  77%|███████▋  | 478/618 [01:01<00:11, 12.09it/s][A
+fold 2 greedy:  78%|███████▊  | 480/618 [01:01<00:11, 12.17it/s][A
+fold 2 greedy:  78%|███████▊  | 482/618 [01:01<00:11, 12.20it/s][A
+fold 2 greedy:  78%|███████▊  | 484/618 [01:02<00:10, 12.21it/s][A
+fold 2 greedy:  79%|███████▊  | 486/618 [01:02<00:10, 12.21it/s][A
+fold 2 greedy:  79%|███████▉  | 488/618 [01:02<00:10, 12.22it/s][A
+fold 2 greedy:  79%|███████▉  | 490/618 [01:02<00:10, 12.18it/s][A
+fold 2 greedy:  80%|███████▉  | 492/618 [01:02<00:10, 12.19it/s][A
+fold 2 greedy:  80%|███████▉  | 494/618 [01:02<00:10, 12.14it/s][A
+fold 2 greedy:  80%|████████  | 496/618 [01:03<00:09, 12.24it/s][A
+fold 2 greedy:  81%|████████  | 498/618 [01:03<00:09, 12.27it/s][A
+fold 2 greedy:  81%|████████  | 500/618 [01:03<00:09, 12.19it/s][A
+fold 2 greedy:  81%|████████  | 502/618 [01:03<00:09, 12.15it/s][A
+fold 2 greedy:  82%|████████▏ | 504/618 [01:03<00:09, 12.15it/s][A
+fold 2 greedy:  82%|████████▏ | 506/618 [01:03<00:09, 12.19it/s][A
+fold 2 greedy:  82%|████████▏ | 508/618 [01:04<00:09, 12.09it/s][A
+fold 2 greedy:  83%|████████▎ | 510/618 [01:05<00:29,  3.67it/s][A
+fold 2 greedy:  83%|████████▎ | 512/618 [01:05<00:22,  4.64it/s][A
+fold 2 greedy:  83%|████████▎ | 514/618 [01:05<00:18,  5.69it/s][A
+fold 2 greedy:  83%|████████▎ | 516/618 [01:06<00:15,  6.77it/s][A
+fold 2 greedy:  84%|████████▍ | 518/618 [01:06<00:12,  7.79it/s][A
+fold 2 greedy:  84%|████████▍ | 520/618 [01:06<00:11,  8.70it/s][A
+fold 2 greedy:  84%|████████▍ | 522/618 [01:06<00:10,  9.48it/s][A
+fold 2 greedy:  85%|████████▍ | 524/618 [01:06<00:09, 10.12it/s][A
+fold 2 greedy:  85%|████████▌ | 526/618 [01:06<00:08, 10.64it/s][A
+fold 2 greedy:  85%|████████▌ | 528/618 [01:07<00:08, 11.07it/s][A
+fold 2 greedy:  86%|████████▌ | 530/618 [01:07<00:07, 11.41it/s][A
+fold 2 greedy:  86%|████████▌ | 532/618 [01:07<00:07, 11.64it/s][A
+fold 2 greedy:  86%|████████▋ | 534/618 [01:07<00:07, 11.69it/s][A
+fold 2 greedy:  87%|████████▋ | 536/618 [01:07<00:06, 11.76it/s][A
+fold 2 greedy:  87%|████████▋ | 538/618 [01:07<00:06, 11.93it/s][A
+fold 2 greedy:  87%|████████▋ | 540/618 [01:08<00:06, 12.04it/s][A
+fold 2 greedy:  88%|████████▊ | 542/618 [01:08<00:06, 12.02it/s][A
+fold 2 greedy:  88%|████████▊ | 544/618 [01:08<00:06, 12.09it/s][A
+fold 2 greedy:  88%|████████▊ | 546/618 [01:08<00:05, 12.06it/s][A
+fold 2 greedy:  89%|████████▊ | 548/618 [01:08<00:05, 12.06it/s][A
+fold 2 greedy:  89%|████████▉ | 550/618 [01:08<00:05, 12.10it/s][A
+fold 2 greedy:  89%|████████▉ | 552/618 [01:09<00:05, 12.15it/s][A
+fold 2 greedy:  90%|████████▉ | 554/618 [01:09<00:05, 12.11it/s][A
+fold 2 greedy:  90%|████████▉ | 556/618 [01:09<00:05, 12.09it/s][A
+fold 2 greedy:  90%|█████████ | 558/618 [01:09<00:04, 12.13it/s][A
+fold 2 greedy:  91%|█████████ | 560/618 [01:09<00:04, 12.08it/s][A
+fold 2 greedy:  91%|█████████ | 562/618 [01:09<00:04, 12.13it/s][A
+fold 2 greedy:  91%|█████████▏| 564/618 [01:09<00:04, 12.20it/s][A
+fold 2 greedy:  92%|█████████▏| 566/618 [01:10<00:04, 12.15it/s][A
+fold 2 greedy:  92%|█████████▏| 568/618 [01:10<00:04, 12.18it/s][A
+fold 2 greedy:  92%|█████████▏| 570/618 [01:10<00:03, 12.13it/s][A
+fold 2 greedy:  93%|█████████▎| 572/618 [01:10<00:03, 12.19it/s][A
+fold 2 greedy:  93%|█████████▎| 574/618 [01:10<00:03, 12.23it/s][A
+fold 2 greedy:  93%|█████████▎| 576/618 [01:11<00:08,  4.98it/s][A
+fold 2 greedy:  94%|█████████▎| 578/618 [01:11<00:06,  6.06it/s][A
+fold 2 greedy:  94%|█████████▍| 580/618 [01:12<00:05,  7.14it/s][A
+fold 2 greedy:  94%|█████████▍| 582/618 [01:12<00:04,  8.14it/s][A
+fold 2 greedy:  94%|█████████▍| 584/618 [01:12<00:03,  9.05it/s][A
+fold 2 greedy:  95%|█████████▍| 586/618 [01:12<00:03,  9.81it/s][A
+fold 2 greedy:  95%|█████████▌| 588/618 [01:12<00:02, 10.45it/s][A
+fold 2 greedy:  95%|█████████▌| 590/618 [01:12<00:02, 10.92it/s][A
+fold 2 greedy:  96%|█████████▌| 592/618 [01:13<00:02, 11.21it/s][A
+fold 2 greedy:  96%|█████████▌| 594/618 [01:13<00:02, 11.55it/s][A
+fold 2 greedy:  96%|█████████▋| 596/618 [01:13<00:01, 11.72it/s][A
+fold 2 greedy:  97%|█████████▋| 598/618 [01:13<00:01, 11.84it/s][A
+fold 2 greedy:  97%|█████████▋| 600/618 [01:13<00:01, 11.92it/s][A
+fold 2 greedy:  97%|█████████▋| 602/618 [01:13<00:01, 11.97it/s][A
+fold 2 greedy:  98%|█████████▊| 604/618 [01:14<00:01, 12.02it/s][A
+fold 2 greedy:  98%|█████████▊| 606/618 [01:14<00:00, 12.09it/s][A
+fold 2 greedy:  98%|█████████▊| 608/618 [01:14<00:00, 12.10it/s][A
+fold 2 greedy:  99%|█████████▊| 610/618 [01:14<00:00, 12.15it/s][A
+fold 2 greedy:  99%|█████████▉| 612/618 [01:15<00:01,  4.14it/s][A
+fold 2 greedy:  99%|█████████▉| 614/618 [01:15<00:00,  5.16it/s][A
+fold 2 greedy: 100%|█████████▉| 616/618 [01:16<00:00,  6.24it/s][A
+fold 2 greedy: 100%|██████████| 618/618 [01:17<00:00,  2.92it/s][Afold 2 greedy: 100%|██████████| 618/618 [01:17<00:00,  7.96it/s]
+ 60%|██████    | 3/5 [05:33<03:21, 100.92s/it]
+fold 3 greedy:   0%|          | 0/618 [00:00<?, ?it/s][A
+fold 3 greedy:   0%|          | 2/618 [00:00<00:54, 11.39it/s][A
+fold 3 greedy:   1%|          | 4/618 [00:00<00:54, 11.37it/s][A
+fold 3 greedy:   1%|          | 6/618 [00:01<03:20,  3.04it/s][A
+fold 3 greedy:   1%|▏         | 8/618 [00:01<02:21,  4.30it/s][A
+fold 3 greedy:   1%|▏         | 9/618 [00:02<04:09,  2.44it/s][A
+fold 3 greedy:   2%|▏         | 11/618 [00:02<02:52,  3.52it/s][A
+fold 3 greedy:   2%|▏         | 12/618 [00:03<04:10,  2.42it/s][A
+fold 3 greedy:   2%|▏         | 13/618 [00:04<05:50,  1.72it/s][A
+fold 3 greedy:   2%|▏         | 15/618 [00:05<05:16,  1.90it/s][A
+fold 3 greedy:   3%|▎         | 17/618 [00:06<03:39,  2.74it/s][A
+fold 3 greedy:   3%|▎         | 18/618 [00:06<04:29,  2.22it/s][A
+fold 3 greedy:   3%|▎         | 20/618 [00:06<03:08,  3.18it/s][A
+fold 3 greedy:   3%|▎         | 21/618 [00:07<03:28,  2.86it/s][A
+fold 3 greedy:   4%|▎         | 23/618 [00:07<02:29,  3.98it/s][A
+fold 3 greedy:   4%|▍         | 24/618 [00:08<04:31,  2.19it/s][A
+fold 3 greedy:   4%|▍         | 25/618 [00:10<07:56,  1.25it/s][A
+fold 3 greedy:   4%|▍         | 27/618 [00:10<05:05,  1.93it/s][A
+fold 3 greedy:   5%|▍         | 29/618 [00:11<03:32,  2.77it/s][A
+fold 3 greedy:   5%|▌         | 31/618 [00:11<02:36,  3.75it/s][A
+fold 3 greedy:   5%|▌         | 32/618 [00:12<03:37,  2.70it/s][A
+fold 3 greedy:   6%|▌         | 34/618 [00:12<02:36,  3.72it/s][A
+fold 3 greedy:   6%|▌         | 36/618 [00:12<01:59,  4.85it/s][A
+fold 3 greedy:   6%|▌         | 38/618 [00:14<04:37,  2.09it/s][A
+fold 3 greedy:   6%|▋         | 39/618 [00:14<04:19,  2.23it/s][A
+fold 3 greedy:   6%|▋         | 40/618 [00:15<04:56,  1.95it/s][A
+fold 3 greedy:   7%|▋         | 41/618 [00:16<05:38,  1.71it/s][A
+fold 3 greedy:   7%|▋         | 42/618 [00:17<05:56,  1.61it/s][A
+fold 3 greedy:   7%|▋         | 44/618 [00:18<05:23,  1.77it/s][A
+fold 3 greedy:   7%|▋         | 46/618 [00:18<03:40,  2.59it/s][A
+fold 3 greedy:   8%|▊         | 47/618 [00:20<06:21,  1.50it/s][A
+fold 3 greedy:   8%|▊         | 49/618 [00:22<08:13,  1.15it/s][A
+fold 3 greedy:   8%|▊         | 51/618 [00:22<05:37,  1.68it/s][A
+fold 3 greedy:   9%|▊         | 53/618 [00:22<04:00,  2.35it/s][A
+fold 3 greedy:   9%|▊         | 54/618 [00:23<05:03,  1.86it/s][A
+fold 3 greedy:   9%|▉         | 55/618 [00:24<05:31,  1.70it/s][A
+fold 3 greedy:   9%|▉         | 57/618 [00:24<03:42,  2.52it/s][A
+fold 3 greedy:  10%|▉         | 59/618 [00:24<02:41,  3.47it/s][A
+fold 3 greedy:  10%|▉         | 60/618 [00:26<04:49,  1.93it/s][A
+fold 3 greedy:  10%|█         | 62/618 [00:26<03:20,  2.77it/s][A
+fold 3 greedy:  10%|█         | 63/618 [00:27<04:14,  2.18it/s][A
+fold 3 greedy:  11%|█         | 65/618 [00:27<02:56,  3.13it/s][A
+fold 3 greedy:  11%|█         | 67/618 [00:27<02:11,  4.18it/s][A
+fold 3 greedy:  11%|█         | 69/618 [00:27<01:43,  5.33it/s][A
+fold 3 greedy:  11%|█▏        | 70/618 [00:28<03:04,  2.98it/s][A
+fold 3 greedy:  12%|█▏        | 72/618 [00:28<02:14,  4.05it/s][A
+fold 3 greedy:  12%|█▏        | 74/618 [00:30<03:21,  2.69it/s][A
+fold 3 greedy:  12%|█▏        | 76/618 [00:30<02:30,  3.59it/s][A
+fold 3 greedy:  13%|█▎        | 78/618 [00:31<03:21,  2.68it/s][A
+fold 3 greedy:  13%|█▎        | 80/618 [00:32<03:52,  2.32it/s][A
+fold 3 greedy:  13%|█▎        | 82/618 [00:32<02:54,  3.08it/s][A
+fold 3 greedy:  14%|█▎        | 84/618 [00:33<02:14,  3.97it/s][A
+fold 3 greedy:  14%|█▍        | 86/618 [00:33<01:46,  4.97it/s][A
+fold 3 greedy:  14%|█▍        | 87/618 [00:34<02:48,  3.15it/s][A
+fold 3 greedy:  14%|█▍        | 89/618 [00:34<02:06,  4.18it/s][A
+fold 3 greedy:  15%|█▍        | 91/618 [00:34<01:39,  5.28it/s][A
+fold 3 greedy:  15%|█▌        | 93/618 [00:36<03:28,  2.52it/s][A
+fold 3 greedy:  15%|█▌        | 95/618 [00:36<02:36,  3.34it/s][A
+fold 3 greedy:  16%|█▌        | 96/618 [00:37<03:33,  2.44it/s][A
+fold 3 greedy:  16%|█▌        | 97/618 [00:38<04:24,  1.97it/s][A
+fold 3 greedy:  16%|█▌        | 98/618 [00:40<07:32,  1.15it/s][A
+fold 3 greedy:  16%|█▌        | 99/618 [00:40<07:33,  1.15it/s][A
+fold 3 greedy:  16%|█▋        | 101/618 [00:42<06:41,  1.29it/s][A
+fold 3 greedy:  17%|█▋        | 102/618 [00:44<08:32,  1.01it/s][A
+fold 3 greedy:  17%|█▋        | 104/618 [00:45<07:38,  1.12it/s][A
+fold 3 greedy:  17%|█▋        | 106/618 [00:45<05:07,  1.66it/s][A
+fold 3 greedy:  17%|█▋        | 108/618 [00:46<04:52,  1.74it/s][A
+fold 3 greedy:  18%|█▊        | 109/618 [00:48<06:15,  1.36it/s][A
+fold 3 greedy:  18%|█▊        | 110/618 [00:48<06:18,  1.34it/s][A
+fold 3 greedy:  18%|█▊        | 112/618 [00:49<04:08,  2.03it/s][A
+fold 3 greedy:  18%|█▊        | 114/618 [00:49<02:55,  2.88it/s][A
+fold 3 greedy:  19%|█▉        | 116/618 [00:49<02:10,  3.86it/s][A
+fold 3 greedy:  19%|█▉        | 118/618 [00:49<01:41,  4.92it/s][A
+fold 3 greedy:  19%|█▉        | 120/618 [00:49<01:22,  6.05it/s][A
+fold 3 greedy:  20%|█▉        | 122/618 [00:49<01:09,  7.14it/s][A
+fold 3 greedy:  20%|██        | 124/618 [00:50<01:00,  8.13it/s][A
+fold 3 greedy:  20%|██        | 126/618 [00:51<02:06,  3.89it/s][A
+fold 3 greedy:  21%|██        | 127/618 [00:52<03:24,  2.41it/s][A
+fold 3 greedy:  21%|██        | 129/618 [00:52<02:28,  3.29it/s][A
+fold 3 greedy:  21%|██        | 130/618 [00:53<03:35,  2.26it/s][A
+fold 3 greedy:  21%|██▏       | 132/618 [00:53<02:32,  3.18it/s][A
+fold 3 greedy:  22%|██▏       | 134/618 [00:53<01:54,  4.22it/s][A
+fold 3 greedy:  22%|██▏       | 136/618 [00:55<03:18,  2.43it/s][A
+fold 3 greedy:  22%|██▏       | 138/618 [00:55<02:28,  3.24it/s][A
+fold 3 greedy:  23%|██▎       | 140/618 [00:55<01:54,  4.19it/s][A
+fold 3 greedy:  23%|██▎       | 141/618 [00:56<02:54,  2.74it/s][A
+fold 3 greedy:  23%|██▎       | 143/618 [00:57<03:14,  2.44it/s][A
+fold 3 greedy:  23%|██▎       | 145/618 [00:57<02:23,  3.29it/s][A
+fold 3 greedy:  24%|██▍       | 147/618 [00:58<01:50,  4.26it/s][A
+fold 3 greedy:  24%|██▍       | 149/618 [00:58<02:22,  3.29it/s][A
+fold 3 greedy:  24%|██▍       | 151/618 [00:59<02:32,  3.06it/s][A
+fold 3 greedy:  25%|██▍       | 152/618 [01:01<04:46,  1.63it/s][A
+fold 3 greedy:  25%|██▍       | 154/618 [01:01<03:21,  2.30it/s][A
+fold 3 greedy:  25%|██▌       | 155/618 [01:02<04:15,  1.81it/s][A
+fold 3 greedy:  25%|██▌       | 157/618 [01:02<02:56,  2.61it/s][A
+fold 3 greedy:  26%|██▌       | 159/618 [01:03<02:09,  3.54it/s][A
+fold 3 greedy:  26%|██▌       | 161/618 [01:04<02:39,  2.87it/s][A
+fold 3 greedy:  26%|██▌       | 162/618 [01:04<03:24,  2.23it/s][A
+fold 3 greedy:  27%|██▋       | 164/618 [01:05<02:25,  3.11it/s][A
+fold 3 greedy:  27%|██▋       | 166/618 [01:05<01:49,  4.12it/s][A
+fold 3 greedy:  27%|██▋       | 168/618 [01:05<01:26,  5.20it/s][A
+fold 3 greedy:  28%|██▊       | 170/618 [01:06<02:33,  2.92it/s][A
+fold 3 greedy:  28%|██▊       | 171/618 [01:07<03:08,  2.37it/s][A
+fold 3 greedy:  28%|██▊       | 172/618 [01:08<04:27,  1.67it/s][A
+fold 3 greedy:  28%|██▊       | 173/618 [01:10<06:02,  1.23it/s][A
+fold 3 greedy:  28%|██▊       | 175/618 [01:10<03:53,  1.90it/s][A
+fold 3 greedy:  28%|██▊       | 176/618 [01:11<04:21,  1.69it/s][A
+fold 3 greedy:  29%|██▊       | 177/618 [01:12<05:42,  1.29it/s][A
+fold 3 greedy:  29%|██▉       | 179/618 [01:12<03:37,  2.02it/s][A
+fold 3 greedy:  29%|██▉       | 181/618 [01:13<02:30,  2.90it/s][A
+fold 3 greedy:  30%|██▉       | 183/618 [01:13<02:42,  2.67it/s][A
+fold 3 greedy:  30%|██▉       | 184/618 [01:15<04:06,  1.76it/s][A
+fold 3 greedy:  30%|███       | 186/618 [01:15<02:50,  2.54it/s][A
+fold 3 greedy:  30%|███       | 188/618 [01:15<02:04,  3.45it/s][A
+fold 3 greedy:  31%|███       | 190/618 [01:15<01:35,  4.49it/s][A
+fold 3 greedy:  31%|███       | 192/618 [01:16<01:16,  5.58it/s][A
+fold 3 greedy:  31%|███       | 193/618 [01:16<02:00,  3.51it/s][A
+fold 3 greedy:  32%|███▏      | 195/618 [01:16<01:31,  4.63it/s][A
+fold 3 greedy:  32%|███▏      | 197/618 [01:17<01:12,  5.79it/s][A
+fold 3 greedy:  32%|███▏      | 199/618 [01:17<01:00,  6.92it/s][A
+fold 3 greedy:  33%|███▎      | 201/618 [01:18<01:51,  3.73it/s][A
+fold 3 greedy:  33%|███▎      | 203/618 [01:18<01:28,  4.71it/s][A
+fold 3 greedy:  33%|███▎      | 204/618 [01:19<02:31,  2.73it/s][A
+fold 3 greedy:  33%|███▎      | 205/618 [01:21<04:51,  1.42it/s][A
+fold 3 greedy:  33%|███▎      | 207/618 [01:21<03:16,  2.10it/s][A
+fold 3 greedy:  34%|███▍      | 209/618 [01:21<02:19,  2.93it/s][A
+fold 3 greedy:  34%|███▍      | 211/618 [01:22<01:44,  3.89it/s][A
+fold 3 greedy:  34%|███▍      | 212/618 [01:23<03:40,  1.84it/s][A
+fold 3 greedy:  35%|███▍      | 214/618 [01:24<02:34,  2.62it/s][A
+fold 3 greedy:  35%|███▍      | 216/618 [01:26<03:53,  1.72it/s][A
+fold 3 greedy:  35%|███▌      | 218/618 [01:26<02:48,  2.38it/s][A
+fold 3 greedy:  35%|███▌      | 219/618 [01:27<03:28,  1.91it/s][A
+fold 3 greedy:  36%|███▌      | 221/618 [01:28<03:33,  1.86it/s][A
+fold 3 greedy:  36%|███▌      | 223/618 [01:29<04:07,  1.60it/s][A
+fold 3 greedy:  36%|███▋      | 225/618 [01:30<03:46,  1.74it/s][A
+fold 3 greedy:  37%|███▋      | 226/618 [01:33<06:18,  1.04it/s][A
+fold 3 greedy:  37%|███▋      | 227/618 [01:35<07:44,  1.19s/it][A
+fold 3 greedy:  37%|███▋      | 229/618 [01:36<05:45,  1.13it/s][A
+fold 3 greedy:  37%|███▋      | 231/618 [01:36<03:55,  1.65it/s][A
+fold 3 greedy:  38%|███▊      | 233/618 [01:37<04:03,  1.58it/s][A
+fold 3 greedy:  38%|███▊      | 235/618 [01:39<04:50,  1.32it/s][A
+fold 3 greedy:  38%|███▊      | 237/618 [01:40<03:28,  1.83it/s][A
+fold 3 greedy:  39%|███▊      | 239/618 [01:40<03:15,  1.94it/s][A
+fold 3 greedy:  39%|███▉      | 241/618 [01:41<02:23,  2.62it/s][A
+fold 3 greedy:  39%|███▉      | 243/618 [01:41<01:49,  3.44it/s][A
+fold 3 greedy:  39%|███▉      | 244/618 [01:42<03:00,  2.08it/s][A
+fold 3 greedy:  40%|███▉      | 246/618 [01:44<03:36,  1.72it/s][A
+fold 3 greedy:  40%|████      | 248/618 [01:45<03:23,  1.82it/s][A
+fold 3 greedy:  40%|████      | 250/618 [01:46<03:17,  1.86it/s][A
+fold 3 greedy:  41%|████      | 252/618 [01:46<02:24,  2.52it/s][A
+fold 3 greedy:  41%|████      | 254/618 [01:46<01:49,  3.32it/s][A
+fold 3 greedy:  41%|████▏     | 256/618 [01:46<01:25,  4.25it/s][A
+fold 3 greedy:  42%|████▏     | 258/618 [01:46<01:08,  5.26it/s][A
+fold 3 greedy:  42%|████▏     | 259/618 [01:48<02:14,  2.67it/s][A
+fold 3 greedy:  42%|████▏     | 260/618 [01:50<04:09,  1.43it/s][A
+fold 3 greedy:  42%|████▏     | 262/618 [01:50<02:48,  2.12it/s][A
+fold 3 greedy:  43%|████▎     | 264/618 [01:50<02:00,  2.94it/s][A
+fold 3 greedy:  43%|████▎     | 265/618 [01:51<03:18,  1.78it/s][A
+fold 3 greedy:  43%|████▎     | 266/618 [01:54<05:44,  1.02it/s][A
+fold 3 greedy:  43%|████▎     | 267/618 [01:54<05:17,  1.10it/s][A
+fold 3 greedy:  44%|████▎     | 269/618 [01:55<04:12,  1.38it/s][A
+fold 3 greedy:  44%|████▍     | 271/618 [01:57<04:20,  1.33it/s][A
+fold 3 greedy:  44%|████▍     | 273/618 [01:57<03:00,  1.91it/s][A
+fold 3 greedy:  44%|████▍     | 275/618 [01:57<02:10,  2.64it/s][A
+fold 3 greedy:  45%|████▍     | 277/618 [01:59<02:43,  2.08it/s][A
+fold 3 greedy:  45%|████▌     | 279/618 [02:00<02:40,  2.11it/s][A
+fold 3 greedy:  45%|████▌     | 280/618 [02:00<02:52,  1.96it/s][A
+fold 3 greedy:  46%|████▌     | 282/618 [02:00<02:02,  2.75it/s][A
+fold 3 greedy:  46%|████▌     | 284/618 [02:01<01:30,  3.68it/s][A
+fold 3 greedy:  46%|████▋     | 286/618 [02:01<01:39,  3.32it/s][A
+fold 3 greedy:  47%|████▋     | 288/618 [02:02<01:16,  4.29it/s][A
+fold 3 greedy:  47%|████▋     | 289/618 [02:03<02:24,  2.27it/s][A
+fold 3 greedy:  47%|████▋     | 291/618 [02:03<01:44,  3.14it/s][A
+fold 3 greedy:  47%|████▋     | 292/618 [02:04<02:48,  1.93it/s][A
+fold 3 greedy:  48%|████▊     | 294/618 [02:06<03:06,  1.73it/s][A
+fold 3 greedy:  48%|████▊     | 295/618 [02:07<03:35,  1.50it/s][A
+fold 3 greedy:  48%|████▊     | 297/618 [02:07<02:24,  2.22it/s][A
+fold 3 greedy:  48%|████▊     | 299/618 [02:07<01:43,  3.07it/s][A
+fold 3 greedy:  49%|████▊     | 301/618 [02:07<01:18,  4.06it/s][A
+fold 3 greedy:  49%|████▉     | 303/618 [02:08<01:38,  3.19it/s][A
+fold 3 greedy:  49%|████▉     | 304/618 [02:09<02:13,  2.36it/s][A
+fold 3 greedy:  50%|████▉     | 306/618 [02:11<03:10,  1.64it/s][A
+fold 3 greedy:  50%|████▉     | 307/618 [02:14<05:27,  1.05s/it][A
+fold 3 greedy:  50%|█████     | 309/618 [02:14<03:37,  1.42it/s][A
+fold 3 greedy:  50%|█████     | 311/618 [02:14<02:31,  2.03it/s][A
+fold 3 greedy:  51%|█████     | 313/618 [02:14<01:49,  2.79it/s][A
+fold 3 greedy:  51%|█████     | 315/618 [02:15<01:22,  3.68it/s][A
+fold 3 greedy:  51%|█████     | 316/618 [02:15<01:25,  3.55it/s][A
+fold 3 greedy:  51%|█████▏    | 318/618 [02:15<01:04,  4.68it/s][A
+fold 3 greedy:  52%|█████▏    | 320/618 [02:15<00:51,  5.83it/s][A
+fold 3 greedy:  52%|█████▏    | 322/618 [02:15<00:42,  6.95it/s][A
+fold 3 greedy:  52%|█████▏    | 324/618 [02:16<00:36,  7.95it/s][A
+fold 3 greedy:  53%|█████▎    | 326/618 [02:17<01:07,  4.31it/s][A
+fold 3 greedy:  53%|█████▎    | 328/618 [02:17<00:54,  5.34it/s][A
+fold 3 greedy:  53%|█████▎    | 330/618 [02:17<00:44,  6.40it/s][A
+fold 3 greedy:  54%|█████▎    | 332/618 [02:18<01:31,  3.13it/s][A
+fold 3 greedy:  54%|█████▍    | 334/618 [02:18<01:10,  4.03it/s][A
+fold 3 greedy:  54%|█████▍    | 335/618 [02:19<01:13,  3.83it/s][A
+fold 3 greedy:  54%|█████▍    | 336/618 [02:20<01:50,  2.55it/s][A
+fold 3 greedy:  55%|█████▍    | 338/618 [02:20<01:18,  3.58it/s][A
+fold 3 greedy:  55%|█████▌    | 340/618 [02:21<01:52,  2.48it/s][A
+fold 3 greedy:  55%|█████▌    | 342/618 [02:22<02:13,  2.07it/s][A
+fold 3 greedy:  56%|█████▌    | 344/618 [02:24<02:27,  1.86it/s][A
+fold 3 greedy:  56%|█████▌    | 345/618 [02:25<02:53,  1.57it/s][A
+fold 3 greedy:  56%|█████▌    | 347/618 [02:25<02:00,  2.25it/s][A
+fold 3 greedy:  56%|█████▋    | 348/618 [02:26<02:30,  1.80it/s][A
+fold 3 greedy:  56%|█████▋    | 349/618 [02:27<02:49,  1.59it/s][A
+fold 3 greedy:  57%|█████▋    | 351/618 [02:27<01:51,  2.39it/s][A
+fold 3 greedy:  57%|█████▋    | 353/618 [02:27<01:19,  3.33it/s][A
+fold 3 greedy:  57%|█████▋    | 355/618 [02:27<00:59,  4.39it/s][A
+fold 3 greedy:  58%|█████▊    | 357/618 [02:28<00:47,  5.50it/s][A
+fold 3 greedy:  58%|█████▊    | 358/618 [02:29<02:06,  2.05it/s][A
+fold 3 greedy:  58%|█████▊    | 360/618 [02:30<02:07,  2.02it/s][A
+fold 3 greedy:  58%|█████▊    | 361/618 [02:32<03:14,  1.32it/s][A
+fold 3 greedy:  59%|█████▊    | 362/618 [02:34<04:01,  1.06it/s][A
+fold 3 greedy:  59%|█████▉    | 364/618 [02:34<02:34,  1.64it/s][A
+fold 3 greedy:  59%|█████▉    | 366/618 [02:34<01:46,  2.36it/s][A
+fold 3 greedy:  59%|█████▉    | 367/618 [02:34<01:41,  2.48it/s][A
+fold 3 greedy:  60%|█████▉    | 369/618 [02:35<01:11,  3.49it/s][A
+fold 3 greedy:  60%|██████    | 371/618 [02:35<00:53,  4.59it/s][A
+fold 3 greedy:  60%|██████    | 373/618 [02:35<00:42,  5.73it/s][A
+fold 3 greedy:  61%|██████    | 375/618 [02:35<00:35,  6.83it/s][A
+fold 3 greedy:  61%|██████    | 377/618 [02:36<00:57,  4.18it/s][A
+fold 3 greedy:  61%|██████    | 378/618 [02:37<01:23,  2.87it/s][A
+fold 3 greedy:  61%|██████▏   | 380/618 [02:38<01:50,  2.16it/s][A
+fold 3 greedy:  62%|██████▏   | 382/618 [02:38<01:19,  2.96it/s][A
+fold 3 greedy:  62%|██████▏   | 384/618 [02:39<01:00,  3.89it/s][A
+fold 3 greedy:  62%|██████▏   | 386/618 [02:39<00:47,  4.92it/s][A
+fold 3 greedy:  63%|██████▎   | 387/618 [02:39<01:07,  3.41it/s][A
+fold 3 greedy:  63%|██████▎   | 389/618 [02:40<00:50,  4.51it/s][A
+fold 3 greedy:  63%|██████▎   | 391/618 [02:40<00:40,  5.65it/s][A
+fold 3 greedy:  63%|██████▎   | 392/618 [02:41<01:18,  2.89it/s][A
+fold 3 greedy:  64%|██████▍   | 394/618 [02:41<01:15,  2.96it/s][A
+fold 3 greedy:  64%|██████▍   | 396/618 [02:42<00:56,  3.95it/s][A
+fold 3 greedy:  64%|██████▍   | 398/618 [02:43<01:30,  2.42it/s][A
+fold 3 greedy:  65%|██████▍   | 399/618 [02:44<01:42,  2.13it/s][A
+fold 3 greedy:  65%|██████▍   | 400/618 [02:45<02:29,  1.46it/s][A
+fold 3 greedy:  65%|██████▍   | 401/618 [02:46<02:42,  1.34it/s][A
+fold 3 greedy:  65%|██████▌   | 403/618 [02:46<01:44,  2.07it/s][A
+fold 3 greedy:  65%|██████▌   | 404/618 [02:48<02:14,  1.59it/s][A
+fold 3 greedy:  66%|██████▌   | 406/618 [02:48<01:52,  1.88it/s][A
+fold 3 greedy:  66%|██████▌   | 408/618 [02:48<01:18,  2.69it/s][A
+fold 3 greedy:  66%|██████▋   | 410/618 [02:50<01:40,  2.06it/s][A
+fold 3 greedy:  67%|██████▋   | 412/618 [02:51<01:55,  1.78it/s][A
+fold 3 greedy:  67%|██████▋   | 413/618 [02:52<02:09,  1.58it/s][A
+fold 3 greedy:  67%|██████▋   | 415/618 [02:52<01:29,  2.27it/s][A
+fold 3 greedy:  67%|██████▋   | 417/618 [02:53<01:04,  3.10it/s][A
+fold 3 greedy:  68%|██████▊   | 419/618 [02:54<01:14,  2.67it/s][A
+fold 3 greedy:  68%|██████▊   | 421/618 [02:54<00:55,  3.53it/s][A
+fold 3 greedy:  68%|██████▊   | 423/618 [02:54<00:43,  4.51it/s][A
+fold 3 greedy:  69%|██████▉   | 425/618 [02:54<00:34,  5.56it/s][A
+fold 3 greedy:  69%|██████▉   | 427/618 [02:55<00:51,  3.68it/s][A
+fold 3 greedy:  69%|██████▉   | 429/618 [02:55<00:40,  4.64it/s][A
+fold 3 greedy:  70%|██████▉   | 431/618 [02:55<00:32,  5.67it/s][A
+fold 3 greedy:  70%|██████▉   | 432/618 [02:57<01:34,  1.97it/s][A
+fold 3 greedy:  70%|███████   | 434/618 [02:58<01:07,  2.73it/s][A
+fold 3 greedy:  71%|███████   | 436/618 [02:58<00:50,  3.64it/s][A
+fold 3 greedy:  71%|███████   | 438/618 [02:58<00:38,  4.67it/s][A
+fold 3 greedy:  71%|███████   | 440/618 [03:00<01:28,  2.01it/s][A
+fold 3 greedy:  72%|███████▏  | 442/618 [03:01<01:22,  2.14it/s][A
+fold 3 greedy:  72%|███████▏  | 444/618 [03:01<01:01,  2.85it/s][A
+fold 3 greedy:  72%|███████▏  | 446/618 [03:01<00:46,  3.70it/s][A
+fold 3 greedy:  72%|███████▏  | 448/618 [03:02<00:36,  4.67it/s][A
+fold 3 greedy:  73%|███████▎  | 450/618 [03:02<00:29,  5.70it/s][A
+fold 3 greedy:  73%|███████▎  | 452/618 [03:04<01:15,  2.20it/s][A
+fold 3 greedy:  73%|███████▎  | 454/618 [03:04<00:56,  2.91it/s][A
+fold 3 greedy:  74%|███████▍  | 456/618 [03:05<01:06,  2.44it/s][A
+fold 3 greedy:  74%|███████▍  | 458/618 [03:05<00:50,  3.20it/s][A
+fold 3 greedy:  74%|███████▍  | 459/618 [03:07<01:18,  2.03it/s][A
+fold 3 greedy:  75%|███████▍  | 461/618 [03:07<00:55,  2.81it/s][A
+fold 3 greedy:  75%|███████▍  | 463/618 [03:07<00:41,  3.72it/s][A
+fold 3 greedy:  75%|███████▌  | 465/618 [03:07<00:38,  4.02it/s][A
+fold 3 greedy:  75%|███████▌  | 466/618 [03:09<01:12,  2.10it/s][A
+fold 3 greedy:  76%|███████▌  | 468/618 [03:09<00:51,  2.92it/s][A
+fold 3 greedy:  76%|███████▌  | 470/618 [03:09<00:38,  3.89it/s][A
+fold 3 greedy:  76%|███████▋  | 472/618 [03:12<01:18,  1.86it/s][A
+fold 3 greedy:  77%|███████▋  | 474/618 [03:12<01:10,  2.03it/s][A
+fold 3 greedy:  77%|███████▋  | 475/618 [03:13<01:15,  1.89it/s][A
+fold 3 greedy:  77%|███████▋  | 477/618 [03:13<00:53,  2.65it/s][A
+fold 3 greedy:  78%|███████▊  | 479/618 [03:13<00:39,  3.56it/s][A
+fold 3 greedy:  78%|███████▊  | 481/618 [03:16<01:17,  1.77it/s][A
+fold 3 greedy:  78%|███████▊  | 482/618 [03:16<01:22,  1.65it/s][A
+fold 3 greedy:  78%|███████▊  | 484/618 [03:17<01:09,  1.92it/s][A
+fold 3 greedy:  79%|███████▊  | 486/618 [03:17<00:49,  2.66it/s][A
+fold 3 greedy:  79%|███████▉  | 487/618 [03:19<01:15,  1.74it/s][A
+fold 3 greedy:  79%|███████▉  | 489/618 [03:19<00:51,  2.49it/s][A
+fold 3 greedy:  79%|███████▉  | 491/618 [03:19<00:37,  3.39it/s][A
+fold 3 greedy:  80%|███████▉  | 492/618 [03:20<00:50,  2.48it/s][A
+fold 3 greedy:  80%|███████▉  | 494/618 [03:20<00:36,  3.43it/s][A
+fold 3 greedy:  80%|████████  | 496/618 [03:20<00:26,  4.52it/s][A
+fold 3 greedy:  80%|████████  | 497/618 [03:22<00:50,  2.41it/s][A
+fold 3 greedy:  81%|████████  | 499/618 [03:22<00:35,  3.36it/s][A
+fold 3 greedy:  81%|████████  | 500/618 [03:22<00:35,  3.29it/s][A
+fold 3 greedy:  81%|████████  | 502/618 [03:23<00:44,  2.61it/s][A
+fold 3 greedy:  82%|████████▏ | 504/618 [03:23<00:32,  3.56it/s][A
+fold 3 greedy:  82%|████████▏ | 506/618 [03:25<00:50,  2.21it/s][A
+fold 3 greedy:  82%|████████▏ | 507/618 [03:26<01:11,  1.56it/s][A
+fold 3 greedy:  82%|████████▏ | 508/618 [03:27<01:16,  1.45it/s][A
+fold 3 greedy:  82%|████████▏ | 509/618 [03:29<01:52,  1.03s/it][A
+fold 3 greedy:  83%|████████▎ | 510/618 [03:30<01:46,  1.02it/s][A
+fold 3 greedy:  83%|████████▎ | 512/618 [03:30<01:04,  1.64it/s][A
+fold 3 greedy:  83%|████████▎ | 514/618 [03:31<00:42,  2.42it/s][A
+fold 3 greedy:  83%|████████▎ | 516/618 [03:32<00:45,  2.26it/s][A
+fold 3 greedy:  84%|████████▍ | 518/618 [03:32<00:32,  3.10it/s][A
+fold 3 greedy:  84%|████████▍ | 520/618 [03:32<00:24,  4.05it/s][A
+fold 3 greedy:  84%|████████▍ | 521/618 [03:34<00:56,  1.71it/s][A
+fold 3 greedy:  85%|████████▍ | 523/618 [03:34<00:38,  2.44it/s][A
+fold 3 greedy:  85%|████████▍ | 525/618 [03:34<00:28,  3.31it/s][A
+fold 3 greedy:  85%|████████▌ | 527/618 [03:34<00:21,  4.30it/s][A
+fold 3 greedy:  86%|████████▌ | 529/618 [03:35<00:16,  5.36it/s][A
+fold 3 greedy:  86%|████████▌ | 531/618 [03:35<00:13,  6.45it/s][A
+fold 3 greedy:  86%|████████▌ | 533/618 [03:36<00:29,  2.87it/s][A
+fold 3 greedy:  87%|████████▋ | 535/618 [03:36<00:22,  3.73it/s][A
+fold 3 greedy:  87%|████████▋ | 536/618 [03:37<00:31,  2.61it/s][A
+fold 3 greedy:  87%|████████▋ | 538/618 [03:38<00:22,  3.55it/s][A
+fold 3 greedy:  87%|████████▋ | 539/618 [03:39<00:32,  2.42it/s][A
+fold 3 greedy:  88%|████████▊ | 541/618 [03:39<00:22,  3.38it/s][A
+fold 3 greedy:  88%|████████▊ | 543/618 [03:39<00:16,  4.45it/s][A
+fold 3 greedy:  88%|████████▊ | 545/618 [03:39<00:13,  5.58it/s][A
+fold 3 greedy:  88%|████████▊ | 546/618 [03:40<00:25,  2.81it/s][A
+fold 3 greedy:  89%|████████▊ | 548/618 [03:40<00:18,  3.83it/s][A
+fold 3 greedy:  89%|████████▉ | 550/618 [03:40<00:13,  4.95it/s][A
+fold 3 greedy:  89%|████████▉ | 552/618 [03:41<00:10,  6.09it/s][A
+fold 3 greedy:  90%|████████▉ | 554/618 [03:42<00:17,  3.56it/s][A
+fold 3 greedy:  90%|████████▉ | 555/618 [03:42<00:21,  2.92it/s][A
+fold 3 greedy:  90%|█████████ | 557/618 [03:43<00:24,  2.45it/s][A
+fold 3 greedy:  90%|█████████ | 559/618 [03:44<00:17,  3.31it/s][A
+fold 3 greedy:  91%|█████████ | 561/618 [03:44<00:13,  4.29it/s][A
+fold 3 greedy:  91%|█████████ | 563/618 [03:44<00:10,  5.35it/s][A
+fold 3 greedy:  91%|█████████▏| 565/618 [03:44<00:10,  5.18it/s][A
+fold 3 greedy:  92%|█████████▏| 567/618 [03:45<00:08,  6.25it/s][A
+fold 3 greedy:  92%|█████████▏| 569/618 [03:45<00:06,  7.31it/s][A
+fold 3 greedy:  92%|█████████▏| 571/618 [03:46<00:11,  3.94it/s][A
+fold 3 greedy:  93%|█████████▎| 572/618 [03:46<00:12,  3.76it/s][A
+fold 3 greedy:  93%|█████████▎| 574/618 [03:46<00:09,  4.88it/s][A
+fold 3 greedy:  93%|█████████▎| 575/618 [03:47<00:13,  3.17it/s][A
+fold 3 greedy:  93%|█████████▎| 577/618 [03:47<00:09,  4.27it/s][A
+fold 3 greedy:  94%|█████████▎| 579/618 [03:47<00:07,  5.44it/s][A
+fold 3 greedy:  94%|█████████▍| 581/618 [03:48<00:05,  6.59it/s][A
+fold 3 greedy:  94%|█████████▍| 583/618 [03:48<00:04,  7.61it/s][A
+fold 3 greedy:  95%|█████████▍| 585/618 [03:48<00:03,  8.54it/s][A
+fold 3 greedy:  95%|█████████▍| 587/618 [03:50<00:10,  2.97it/s][A
+fold 3 greedy:  95%|█████████▌| 589/618 [03:52<00:16,  1.75it/s][A
+fold 3 greedy:  95%|█████████▌| 590/618 [03:53<00:17,  1.56it/s][A
+fold 3 greedy:  96%|█████████▌| 592/618 [03:53<00:11,  2.21it/s][A
+fold 3 greedy:  96%|█████████▌| 594/618 [03:53<00:07,  3.00it/s][A
+fold 3 greedy:  96%|█████████▋| 596/618 [03:53<00:05,  3.93it/s][A
+fold 3 greedy:  97%|█████████▋| 597/618 [03:54<00:08,  2.60it/s][A
+fold 3 greedy:  97%|█████████▋| 599/618 [03:54<00:05,  3.55it/s][A
+fold 3 greedy:  97%|█████████▋| 600/618 [03:55<00:06,  2.87it/s][A
+fold 3 greedy:  97%|█████████▋| 601/618 [03:55<00:06,  2.65it/s][A
+fold 3 greedy:  98%|█████████▊| 603/618 [03:56<00:06,  2.44it/s][A
+fold 3 greedy:  98%|█████████▊| 604/618 [03:57<00:07,  1.91it/s][A
+fold 3 greedy:  98%|█████████▊| 605/618 [03:58<00:07,  1.83it/s][A
+fold 3 greedy:  98%|█████████▊| 607/618 [03:59<00:05,  1.90it/s][A
+fold 3 greedy:  98%|█████████▊| 608/618 [04:00<00:05,  1.69it/s][A
+fold 3 greedy:  99%|█████████▊| 610/618 [04:01<00:04,  1.84it/s][A
+fold 3 greedy:  99%|█████████▉| 612/618 [04:01<00:02,  2.63it/s][A
+fold 3 greedy:  99%|█████████▉| 613/618 [04:02<00:02,  2.03it/s][A
+fold 3 greedy: 100%|█████████▉| 615/618 [04:03<00:01,  1.93it/s][A
+fold 3 greedy: 100%|█████████▉| 616/618 [04:03<00:00,  2.10it/s][A
+fold 3 greedy: 100%|██████████| 618/618 [04:03<00:00,  3.04it/s][Afold 3 greedy: 100%|██████████| 618/618 [04:03<00:00,  2.53it/s]
+ 80%|████████  | 4/5 [09:37<02:37, 157.37s/it]
+fold 4 greedy:   0%|          | 0/618 [00:00<?, ?it/s][A
+fold 4 greedy:   0%|          | 2/618 [00:00<00:55, 11.07it/s][A
+fold 4 greedy:   1%|          | 4/618 [00:00<00:55, 11.07it/s][A
+fold 4 greedy:   1%|          | 6/618 [00:00<01:27,  6.96it/s][A
+fold 4 greedy:   1%|▏         | 8/618 [00:00<01:16,  7.96it/s][A
+fold 4 greedy:   2%|▏         | 10/618 [00:01<01:08,  8.92it/s][A
+fold 4 greedy:   2%|▏         | 12/618 [00:01<01:03,  9.56it/s][A
+fold 4 greedy:   2%|▏         | 14/618 [00:02<02:15,  4.45it/s][A
+fold 4 greedy:   3%|▎         | 16/618 [00:02<01:49,  5.51it/s][A
+fold 4 greedy:   3%|▎         | 18/618 [00:02<01:31,  6.57it/s][A
+fold 4 greedy:   3%|▎         | 20/618 [00:02<01:19,  7.54it/s][A
+fold 4 greedy:   4%|▎         | 22/618 [00:02<01:11,  8.38it/s][A
+fold 4 greedy:   4%|▍         | 24/618 [00:04<02:41,  3.69it/s][A
+fold 4 greedy:   4%|▍         | 26/618 [00:05<03:47,  2.60it/s][A
+fold 4 greedy:   5%|▍         | 28/618 [00:05<02:54,  3.39it/s][A
+fold 4 greedy:   5%|▍         | 30/618 [00:05<02:17,  4.28it/s][A
+fold 4 greedy:   5%|▌         | 32/618 [00:06<01:51,  5.25it/s][A
+fold 4 greedy:   6%|▌         | 34/618 [00:06<01:33,  6.23it/s][A
+fold 4 greedy:   6%|▌         | 36/618 [00:07<02:32,  3.81it/s][A
+fold 4 greedy:   6%|▌         | 37/618 [00:08<03:49,  2.53it/s][A
+fold 4 greedy:   6%|▋         | 39/618 [00:10<05:42,  1.69it/s][A
+fold 4 greedy:   6%|▋         | 40/618 [00:11<06:05,  1.58it/s][A
+fold 4 greedy:   7%|▋         | 42/618 [00:11<04:12,  2.28it/s][A
+fold 4 greedy:   7%|▋         | 44/618 [00:11<03:04,  3.12it/s][A
+fold 4 greedy:   7%|▋         | 46/618 [00:11<02:20,  4.08it/s][A
+fold 4 greedy:   8%|▊         | 48/618 [00:11<01:51,  5.12it/s][A
+fold 4 greedy:   8%|▊         | 50/618 [00:11<01:32,  6.16it/s][A
+fold 4 greedy:   8%|▊         | 52/618 [00:12<02:12,  4.27it/s][A
+fold 4 greedy:   9%|▊         | 54/618 [00:12<01:47,  5.27it/s][A
+fold 4 greedy:   9%|▉         | 56/618 [00:13<01:29,  6.28it/s][A
+fold 4 greedy:   9%|▉         | 58/618 [00:13<01:17,  7.25it/s][A
+fold 4 greedy:  10%|▉         | 60/618 [00:13<01:08,  8.11it/s][A
+fold 4 greedy:  10%|█         | 62/618 [00:13<01:03,  8.78it/s][A
+fold 4 greedy:  10%|█         | 64/618 [00:13<00:59,  9.38it/s][A
+fold 4 greedy:  11%|█         | 66/618 [00:13<00:56,  9.83it/s][A
+fold 4 greedy:  11%|█         | 68/618 [00:14<00:53, 10.24it/s][A
+fold 4 greedy:  11%|█▏        | 70/618 [00:14<00:52, 10.53it/s][A
+fold 4 greedy:  12%|█▏        | 72/618 [00:14<00:50, 10.74it/s][A
+fold 4 greedy:  12%|█▏        | 74/618 [00:14<00:50, 10.87it/s][A
+fold 4 greedy:  12%|█▏        | 76/618 [00:14<00:49, 10.99it/s][A
+fold 4 greedy:  13%|█▎        | 78/618 [00:15<00:48, 11.07it/s][A
+fold 4 greedy:  13%|█▎        | 80/618 [00:16<02:09,  4.15it/s][A
+fold 4 greedy:  13%|█▎        | 82/618 [00:16<01:44,  5.11it/s][A
+fold 4 greedy:  14%|█▎        | 84/618 [00:16<01:27,  6.12it/s][A
+fold 4 greedy:  14%|█▍        | 86/618 [00:16<01:15,  7.08it/s][A
+fold 4 greedy:  14%|█▍        | 88/618 [00:17<01:25,  6.20it/s][A
+fold 4 greedy:  15%|█▍        | 90/618 [00:17<01:13,  7.17it/s][A
+fold 4 greedy:  15%|█▍        | 92/618 [00:17<01:05,  8.05it/s][A
+fold 4 greedy:  15%|█▌        | 94/618 [00:17<00:59,  8.79it/s][A
+fold 4 greedy:  16%|█▌        | 96/618 [00:17<00:55,  9.39it/s][A
+fold 4 greedy:  16%|█▌        | 98/618 [00:18<00:52,  9.89it/s][A
+fold 4 greedy:  16%|█▌        | 100/618 [00:19<02:08,  4.03it/s][A
+fold 4 greedy:  17%|█▋        | 102/618 [00:19<01:43,  5.00it/s][A
+fold 4 greedy:  17%|█▋        | 104/618 [00:19<01:25,  5.99it/s][A
+fold 4 greedy:  17%|█▋        | 106/618 [00:20<02:24,  3.54it/s][A
+fold 4 greedy:  17%|█▋        | 108/618 [00:20<01:54,  4.45it/s][A
+fold 4 greedy:  18%|█▊        | 110/618 [00:21<01:33,  5.43it/s][A
+fold 4 greedy:  18%|█▊        | 112/618 [00:21<01:18,  6.44it/s][A
+fold 4 greedy:  18%|█▊        | 114/618 [00:21<01:08,  7.38it/s][A
+fold 4 greedy:  19%|█▉        | 116/618 [00:21<01:00,  8.23it/s][A
+fold 4 greedy:  19%|█▉        | 118/618 [00:21<00:55,  8.94it/s][A
+fold 4 greedy:  19%|█▉        | 120/618 [00:21<00:52,  9.52it/s][A
+fold 4 greedy:  20%|█▉        | 122/618 [00:22<00:49, 10.00it/s][A
+fold 4 greedy:  20%|██        | 124/618 [00:22<00:48, 10.28it/s][A
+fold 4 greedy:  20%|██        | 126/618 [00:24<02:58,  2.76it/s][A
+fold 4 greedy:  21%|██        | 128/618 [00:24<02:17,  3.57it/s][A
+fold 4 greedy:  21%|██        | 129/618 [00:25<03:06,  2.62it/s][A
+fold 4 greedy:  21%|██        | 131/618 [00:25<02:18,  3.52it/s][A
+fold 4 greedy:  22%|██▏       | 133/618 [00:25<01:59,  4.07it/s][A
+fold 4 greedy:  22%|██▏       | 135/618 [00:25<01:34,  5.10it/s][A
+fold 4 greedy:  22%|██▏       | 137/618 [00:26<01:18,  6.15it/s][A
+fold 4 greedy:  22%|██▏       | 139/618 [00:26<01:07,  7.13it/s][A
+fold 4 greedy:  23%|██▎       | 141/618 [00:26<00:59,  8.00it/s][A
+fold 4 greedy:  23%|██▎       | 143/618 [00:27<01:55,  4.12it/s][A
+fold 4 greedy:  23%|██▎       | 145/618 [00:27<01:32,  5.10it/s][A
+fold 4 greedy:  24%|██▍       | 147/618 [00:27<01:16,  6.12it/s][A
+fold 4 greedy:  24%|██▍       | 149/618 [00:28<01:06,  7.10it/s][A
+fold 4 greedy:  24%|██▍       | 151/618 [00:29<02:20,  3.33it/s][A
+fold 4 greedy:  25%|██▍       | 153/618 [00:29<01:50,  4.23it/s][A
+fold 4 greedy:  25%|██▌       | 155/618 [00:29<01:28,  5.20it/s][A
+fold 4 greedy:  25%|██▌       | 156/618 [00:30<02:33,  3.00it/s][A
+fold 4 greedy:  25%|██▌       | 157/618 [00:31<03:41,  2.08it/s][A
+fold 4 greedy:  26%|██▌       | 158/618 [00:33<05:41,  1.35it/s][A
+fold 4 greedy:  26%|██▌       | 159/618 [00:34<05:59,  1.28it/s][A
+fold 4 greedy:  26%|██▌       | 161/618 [00:34<03:47,  2.00it/s][A
+fold 4 greedy:  26%|██▌       | 162/618 [00:34<03:23,  2.24it/s][A
+fold 4 greedy:  27%|██▋       | 164/618 [00:34<02:18,  3.27it/s][A
+fold 4 greedy:  27%|██▋       | 165/618 [00:36<04:29,  1.68it/s][A
+fold 4 greedy:  27%|██▋       | 167/618 [00:36<03:00,  2.50it/s][A
+fold 4 greedy:  27%|██▋       | 169/618 [00:36<02:10,  3.44it/s][A
+fold 4 greedy:  28%|██▊       | 171/618 [00:37<01:39,  4.49it/s][A
+fold 4 greedy:  28%|██▊       | 172/618 [00:37<02:02,  3.65it/s][A
+fold 4 greedy:  28%|██▊       | 174/618 [00:37<01:32,  4.80it/s][A
+fold 4 greedy:  28%|██▊       | 176/618 [00:37<01:14,  5.94it/s][A
+fold 4 greedy:  29%|██▉       | 178/618 [00:38<01:02,  6.99it/s][A
+fold 4 greedy:  29%|██▉       | 180/618 [00:38<00:55,  7.96it/s][A
+fold 4 greedy:  29%|██▉       | 182/618 [00:38<00:49,  8.74it/s][A
+fold 4 greedy:  30%|██▉       | 184/618 [00:38<00:46,  9.39it/s][A
+fold 4 greedy:  30%|███       | 186/618 [00:38<00:44,  9.78it/s][A
+fold 4 greedy:  30%|███       | 188/618 [00:39<00:42, 10.19it/s][A
+fold 4 greedy:  31%|███       | 190/618 [00:39<00:40, 10.48it/s][A
+fold 4 greedy:  31%|███       | 192/618 [00:41<02:21,  3.00it/s][A
+fold 4 greedy:  31%|███       | 193/618 [00:41<02:46,  2.55it/s][A
+fold 4 greedy:  32%|███▏      | 195/618 [00:41<02:03,  3.44it/s][A
+fold 4 greedy:  32%|███▏      | 197/618 [00:42<01:35,  4.43it/s][A
+fold 4 greedy:  32%|███▏      | 199/618 [00:43<02:56,  2.37it/s][A
+fold 4 greedy:  33%|███▎      | 201/618 [00:43<02:12,  3.15it/s][A
+fold 4 greedy:  33%|███▎      | 203/618 [00:44<01:42,  4.04it/s][A
+fold 4 greedy:  33%|███▎      | 205/618 [00:44<01:37,  4.24it/s][A
+fold 4 greedy:  33%|███▎      | 207/618 [00:44<01:18,  5.23it/s][A
+fold 4 greedy:  34%|███▍      | 209/618 [00:44<01:05,  6.26it/s][A
+fold 4 greedy:  34%|███▍      | 211/618 [00:45<00:56,  7.24it/s][A
+fold 4 greedy:  34%|███▍      | 213/618 [00:45<01:04,  6.28it/s][A
+fold 4 greedy:  35%|███▍      | 215/618 [00:45<00:55,  7.25it/s][A
+fold 4 greedy:  35%|███▌      | 217/618 [00:45<00:49,  8.10it/s][A
+fold 4 greedy:  35%|███▌      | 219/618 [00:45<00:45,  8.86it/s][A
+fold 4 greedy:  36%|███▌      | 221/618 [00:46<00:41,  9.49it/s][A
+fold 4 greedy:  36%|███▌      | 223/618 [00:47<02:07,  3.10it/s][A
+fold 4 greedy:  36%|███▋      | 225/618 [00:47<01:39,  3.96it/s][A
+fold 4 greedy:  37%|███▋      | 227/618 [00:48<01:19,  4.91it/s][A
+fold 4 greedy:  37%|███▋      | 229/618 [00:48<01:05,  5.90it/s][A
+fold 4 greedy:  37%|███▋      | 231/618 [00:48<00:56,  6.89it/s][A
+fold 4 greedy:  38%|███▊      | 233/618 [00:48<00:49,  7.81it/s][A
+fold 4 greedy:  38%|███▊      | 235/618 [00:49<01:32,  4.12it/s][A
+fold 4 greedy:  38%|███▊      | 237/618 [00:50<01:54,  3.33it/s][A
+fold 4 greedy:  39%|███▊      | 239/618 [00:50<01:29,  4.22it/s][A
+fold 4 greedy:  39%|███▉      | 241/618 [00:50<01:12,  5.19it/s][A
+fold 4 greedy:  39%|███▉      | 242/618 [00:51<02:07,  2.96it/s][A
+fold 4 greedy:  39%|███▉      | 244/618 [00:52<01:35,  3.92it/s][A
+fold 4 greedy:  40%|███▉      | 246/618 [00:52<01:14,  4.97it/s][A
+fold 4 greedy:  40%|███▉      | 247/618 [00:53<02:53,  2.13it/s][A
+fold 4 greedy:  40%|████      | 249/618 [00:54<02:04,  2.97it/s][A
+fold 4 greedy:  41%|████      | 251/618 [00:55<02:26,  2.50it/s][A
+fold 4 greedy:  41%|████      | 253/618 [00:55<01:49,  3.34it/s][A
+fold 4 greedy:  41%|████      | 254/618 [00:56<03:06,  1.95it/s][A
+fold 4 greedy:  41%|████▏     | 255/618 [00:57<02:52,  2.11it/s][A
+fold 4 greedy:  42%|████▏     | 257/618 [00:57<01:58,  3.04it/s][A
+fold 4 greedy:  42%|████▏     | 259/618 [00:57<01:27,  4.09it/s][A
+fold 4 greedy:  42%|████▏     | 261/618 [00:57<01:08,  5.19it/s][A
+fold 4 greedy:  43%|████▎     | 263/618 [00:57<00:56,  6.26it/s][A
+fold 4 greedy:  43%|████▎     | 265/618 [00:58<00:48,  7.29it/s][A
+fold 4 greedy:  43%|████▎     | 267/618 [00:58<00:56,  6.27it/s][A
+fold 4 greedy:  44%|████▎     | 269/618 [00:58<00:48,  7.20it/s][A
+fold 4 greedy:  44%|████▍     | 271/618 [00:58<00:42,  8.10it/s][A
+fold 4 greedy:  44%|████▍     | 273/618 [00:58<00:39,  8.83it/s][A
+fold 4 greedy:  44%|████▍     | 275/618 [00:59<00:36,  9.48it/s][A
+fold 4 greedy:  45%|████▍     | 277/618 [00:59<00:46,  7.31it/s][A
+fold 4 greedy:  45%|████▌     | 279/618 [00:59<00:53,  6.29it/s][A
+fold 4 greedy:  45%|████▌     | 280/618 [01:00<01:43,  3.27it/s][A
+fold 4 greedy:  46%|████▌     | 282/618 [01:01<01:18,  4.29it/s][A
+fold 4 greedy:  46%|████▌     | 284/618 [01:01<01:02,  5.37it/s][A
+fold 4 greedy:  46%|████▋     | 286/618 [01:01<00:51,  6.40it/s][A
+fold 4 greedy:  46%|████▋     | 287/618 [01:02<01:55,  2.87it/s][A
+fold 4 greedy:  47%|████▋     | 289/618 [01:02<01:25,  3.85it/s][A
+fold 4 greedy:  47%|████▋     | 291/618 [01:03<01:06,  4.93it/s][A
+fold 4 greedy:  47%|████▋     | 293/618 [01:03<00:54,  5.97it/s][A
+fold 4 greedy:  48%|████▊     | 295/618 [01:03<00:46,  7.01it/s][A
+fold 4 greedy:  48%|████▊     | 297/618 [01:03<00:40,  7.94it/s][A
+fold 4 greedy:  48%|████▊     | 299/618 [01:03<00:36,  8.69it/s][A
+fold 4 greedy:  49%|████▊     | 301/618 [01:03<00:34,  9.28it/s][A
+fold 4 greedy:  49%|████▉     | 303/618 [01:04<00:32,  9.73it/s][A
+fold 4 greedy:  49%|████▉     | 305/618 [01:04<00:30, 10.18it/s][A
+fold 4 greedy:  50%|████▉     | 307/618 [01:05<01:30,  3.44it/s][A
+fold 4 greedy:  50%|█████     | 309/618 [01:05<01:11,  4.33it/s][A
+fold 4 greedy:  50%|█████     | 311/618 [01:06<00:57,  5.32it/s][A
+fold 4 greedy:  51%|█████     | 313/618 [01:06<00:48,  6.31it/s][A
+fold 4 greedy:  51%|█████     | 315/618 [01:07<01:30,  3.37it/s][A
+fold 4 greedy:  51%|█████▏    | 317/618 [01:08<01:49,  2.74it/s][A
+fold 4 greedy:  51%|█████▏    | 318/618 [01:09<02:14,  2.24it/s][A
+fold 4 greedy:  52%|█████▏    | 320/618 [01:09<01:37,  3.06it/s][A
+fold 4 greedy:  52%|█████▏    | 322/618 [01:09<01:13,  4.00it/s][A
+fold 4 greedy:  52%|█████▏    | 323/618 [01:10<01:53,  2.61it/s][A
+fold 4 greedy:  53%|█████▎    | 325/618 [01:11<02:00,  2.44it/s][A
+fold 4 greedy:  53%|█████▎    | 326/618 [01:13<02:53,  1.68it/s][A
+fold 4 greedy:  53%|█████▎    | 328/618 [01:13<01:59,  2.43it/s][A
+fold 4 greedy:  53%|█████▎    | 330/618 [01:13<01:26,  3.32it/s][A
+fold 4 greedy:  54%|█████▎    | 332/618 [01:13<01:06,  4.32it/s][A
+fold 4 greedy:  54%|█████▍    | 334/618 [01:13<00:52,  5.38it/s][A
+fold 4 greedy:  54%|█████▍    | 336/618 [01:13<00:43,  6.42it/s][A
+fold 4 greedy:  55%|█████▍    | 338/618 [01:14<00:37,  7.43it/s][A
+fold 4 greedy:  55%|█████▌    | 340/618 [01:14<00:33,  8.30it/s][A
+fold 4 greedy:  55%|█████▌    | 342/618 [01:14<00:30,  9.02it/s][A
+fold 4 greedy:  56%|█████▌    | 344/618 [01:14<00:28,  9.58it/s][A
+fold 4 greedy:  56%|█████▌    | 346/618 [01:14<00:26, 10.07it/s][A
+fold 4 greedy:  56%|█████▋    | 348/618 [01:14<00:26, 10.36it/s][A
+fold 4 greedy:  57%|█████▋    | 350/618 [01:15<00:25, 10.45it/s][A
+fold 4 greedy:  57%|█████▋    | 352/618 [01:15<00:24, 10.73it/s][A
+fold 4 greedy:  57%|█████▋    | 354/618 [01:16<00:54,  4.82it/s][A
+fold 4 greedy:  58%|█████▊    | 356/618 [01:16<00:45,  5.81it/s][A
+fold 4 greedy:  58%|█████▊    | 358/618 [01:16<00:38,  6.80it/s][A
+fold 4 greedy:  58%|█████▊    | 360/618 [01:16<00:33,  7.70it/s][A
+fold 4 greedy:  59%|█████▊    | 362/618 [01:18<01:30,  2.81it/s][A
+fold 4 greedy:  59%|█████▊    | 363/618 [01:19<01:53,  2.25it/s][A
+fold 4 greedy:  59%|█████▉    | 365/618 [01:19<01:22,  3.08it/s][A
+fold 4 greedy:  59%|█████▉    | 366/618 [01:20<01:46,  2.37it/s][A
+fold 4 greedy:  60%|█████▉    | 368/618 [01:21<01:44,  2.40it/s][A
+fold 4 greedy:  60%|█████▉    | 370/618 [01:21<01:15,  3.27it/s][A
+fold 4 greedy:  60%|██████    | 371/618 [01:22<01:48,  2.28it/s][A
+fold 4 greedy:  60%|██████    | 372/618 [01:23<02:22,  1.72it/s][A
+fold 4 greedy:  61%|██████    | 374/618 [01:23<01:35,  2.54it/s][A
+fold 4 greedy:  61%|██████    | 376/618 [01:23<01:09,  3.50it/s][A
+fold 4 greedy:  61%|██████    | 378/618 [01:24<00:52,  4.55it/s][A
+fold 4 greedy:  61%|██████▏   | 380/618 [01:24<00:42,  5.64it/s][A
+fold 4 greedy:  62%|██████▏   | 382/618 [01:24<00:35,  6.69it/s][A
+fold 4 greedy:  62%|██████▏   | 384/618 [01:24<00:30,  7.65it/s][A
+fold 4 greedy:  62%|██████▏   | 386/618 [01:24<00:27,  8.49it/s][A
+fold 4 greedy:  63%|██████▎   | 388/618 [01:25<00:33,  6.87it/s][A
+fold 4 greedy:  63%|██████▎   | 390/618 [01:25<00:29,  7.79it/s][A
+fold 4 greedy:  63%|██████▎   | 392/618 [01:25<00:26,  8.59it/s][A
+fold 4 greedy:  64%|██████▍   | 394/618 [01:26<01:02,  3.57it/s][A
+fold 4 greedy:  64%|██████▍   | 396/618 [01:27<00:49,  4.49it/s][A
+fold 4 greedy:  64%|██████▍   | 398/618 [01:27<00:40,  5.48it/s][A
+fold 4 greedy:  65%|██████▍   | 399/618 [01:29<01:49,  2.01it/s][A
+fold 4 greedy:  65%|██████▍   | 401/618 [01:29<01:18,  2.77it/s][A
+fold 4 greedy:  65%|██████▌   | 403/618 [01:29<00:58,  3.66it/s][A
+fold 4 greedy:  66%|██████▌   | 405/618 [01:29<00:45,  4.66it/s][A
+fold 4 greedy:  66%|██████▌   | 406/618 [01:31<01:27,  2.43it/s][A
+fold 4 greedy:  66%|██████▌   | 408/618 [01:31<01:03,  3.32it/s][A
+fold 4 greedy:  66%|██████▋   | 410/618 [01:31<00:48,  4.32it/s][A
+fold 4 greedy:  67%|██████▋   | 412/618 [01:31<00:38,  5.39it/s][A
+fold 4 greedy:  67%|██████▋   | 413/618 [01:32<01:07,  3.02it/s][A
+fold 4 greedy:  67%|██████▋   | 415/618 [01:32<00:50,  4.05it/s][A
+fold 4 greedy:  67%|██████▋   | 417/618 [01:32<00:39,  5.14it/s][A
+fold 4 greedy:  68%|██████▊   | 419/618 [01:33<00:54,  3.68it/s][A
+fold 4 greedy:  68%|██████▊   | 420/618 [01:34<01:12,  2.73it/s][A
+fold 4 greedy:  68%|██████▊   | 422/618 [01:34<00:52,  3.71it/s][A
+fold 4 greedy:  69%|██████▊   | 424/618 [01:34<00:40,  4.76it/s][A
+fold 4 greedy:  69%|██████▉   | 426/618 [01:35<00:32,  5.84it/s][A
+fold 4 greedy:  69%|██████▉   | 428/618 [01:35<00:27,  6.90it/s][A
+fold 4 greedy:  70%|██████▉   | 430/618 [01:35<00:24,  7.82it/s][A
+fold 4 greedy:  70%|██████▉   | 432/618 [01:35<00:21,  8.66it/s][A
+fold 4 greedy:  70%|███████   | 434/618 [01:35<00:19,  9.33it/s][A
+fold 4 greedy:  71%|███████   | 436/618 [01:35<00:18,  9.90it/s][A
+fold 4 greedy:  71%|███████   | 438/618 [01:36<00:17, 10.25it/s][A
+fold 4 greedy:  71%|███████   | 440/618 [01:36<00:16, 10.55it/s][A
+fold 4 greedy:  72%|███████▏  | 442/618 [01:37<00:53,  3.32it/s][A
+fold 4 greedy:  72%|███████▏  | 444/618 [01:39<01:09,  2.50it/s][A
+fold 4 greedy:  72%|███████▏  | 446/618 [01:39<00:52,  3.26it/s][A
+fold 4 greedy:  72%|███████▏  | 448/618 [01:39<00:41,  4.15it/s][A
+fold 4 greedy:  73%|███████▎  | 450/618 [01:39<00:32,  5.11it/s][A
+fold 4 greedy:  73%|███████▎  | 452/618 [01:41<00:58,  2.85it/s][A
+fold 4 greedy:  73%|███████▎  | 454/618 [01:41<00:44,  3.67it/s][A
+fold 4 greedy:  74%|███████▍  | 456/618 [01:41<00:35,  4.60it/s][A
+fold 4 greedy:  74%|███████▍  | 457/618 [01:42<00:52,  3.06it/s][A
+fold 4 greedy:  74%|███████▍  | 459/618 [01:43<01:11,  2.24it/s][A
+fold 4 greedy:  74%|███████▍  | 460/618 [01:44<01:33,  1.69it/s][A
+fold 4 greedy:  75%|███████▍  | 462/618 [01:45<01:04,  2.41it/s][A
+fold 4 greedy:  75%|███████▌  | 464/618 [01:45<00:46,  3.28it/s][A
+fold 4 greedy:  75%|███████▌  | 466/618 [01:46<01:14,  2.04it/s][A
+fold 4 greedy:  76%|███████▌  | 468/618 [01:47<00:54,  2.76it/s][A
+fold 4 greedy:  76%|███████▌  | 470/618 [01:47<00:41,  3.60it/s][A
+fold 4 greedy:  76%|███████▋  | 472/618 [01:47<00:37,  3.91it/s][A
+fold 4 greedy:  77%|███████▋  | 474/618 [01:48<00:34,  4.14it/s][A
+fold 4 greedy:  77%|███████▋  | 476/618 [01:48<00:27,  5.12it/s][A
+fold 4 greedy:  77%|███████▋  | 477/618 [01:50<01:12,  1.95it/s][A
+fold 4 greedy:  78%|███████▊  | 479/618 [01:50<00:51,  2.70it/s][A
+fold 4 greedy:  78%|███████▊  | 481/618 [01:50<00:38,  3.60it/s][A
+fold 4 greedy:  78%|███████▊  | 483/618 [01:50<00:29,  4.59it/s][A
+fold 4 greedy:  78%|███████▊  | 484/618 [01:51<00:31,  4.19it/s][A
+fold 4 greedy:  78%|███████▊  | 485/618 [01:52<00:58,  2.27it/s][A
+fold 4 greedy:  79%|███████▉  | 487/618 [01:52<00:40,  3.21it/s][A
+fold 4 greedy:  79%|███████▉  | 489/618 [01:52<00:30,  4.27it/s][A
+fold 4 greedy:  79%|███████▉  | 491/618 [01:52<00:23,  5.38it/s][A
+fold 4 greedy:  80%|███████▉  | 493/618 [01:53<00:19,  6.44it/s][A
+fold 4 greedy:  80%|████████  | 495/618 [01:53<00:16,  7.46it/s][A
+fold 4 greedy:  80%|████████  | 497/618 [01:53<00:14,  8.35it/s][A
+fold 4 greedy:  81%|████████  | 499/618 [01:53<00:13,  9.10it/s][A
+fold 4 greedy:  81%|████████  | 501/618 [01:53<00:12,  9.66it/s][A
+fold 4 greedy:  81%|████████▏ | 503/618 [01:53<00:11, 10.08it/s][A
+fold 4 greedy:  82%|████████▏ | 505/618 [01:54<00:10, 10.35it/s][A
+fold 4 greedy:  82%|████████▏ | 507/618 [01:54<00:10, 10.59it/s][A
+fold 4 greedy:  82%|████████▏ | 509/618 [01:54<00:10, 10.77it/s][A
+fold 4 greedy:  83%|████████▎ | 511/618 [01:54<00:09, 10.90it/s][A
+fold 4 greedy:  83%|████████▎ | 513/618 [01:54<00:09, 10.95it/s][A
+fold 4 greedy:  83%|████████▎ | 515/618 [01:55<00:22,  4.59it/s][A
+fold 4 greedy:  84%|████████▎ | 517/618 [01:56<00:18,  5.59it/s][A
+fold 4 greedy:  84%|████████▍ | 519/618 [01:56<00:15,  6.56it/s][A
+fold 4 greedy:  84%|████████▍ | 521/618 [01:56<00:12,  7.48it/s][A
+fold 4 greedy:  85%|████████▍ | 523/618 [01:56<00:11,  8.32it/s][A
+fold 4 greedy:  85%|████████▍ | 525/618 [01:56<00:10,  9.01it/s][A
+fold 4 greedy:  85%|████████▌ | 527/618 [01:58<00:31,  2.88it/s][A
+fold 4 greedy:  86%|████████▌ | 529/618 [01:58<00:23,  3.71it/s][A
+fold 4 greedy:  86%|████████▌ | 531/618 [01:58<00:18,  4.64it/s][A
+fold 4 greedy:  86%|████████▌ | 533/618 [01:59<00:15,  5.63it/s][A
+fold 4 greedy:  87%|████████▋ | 535/618 [01:59<00:15,  5.34it/s][A
+fold 4 greedy:  87%|████████▋ | 537/618 [01:59<00:12,  6.31it/s][A
+fold 4 greedy:  87%|████████▋ | 539/618 [01:59<00:10,  7.27it/s][A
+fold 4 greedy:  88%|████████▊ | 541/618 [02:01<00:25,  3.07it/s][A
+fold 4 greedy:  88%|████████▊ | 543/618 [02:01<00:19,  3.92it/s][A
+fold 4 greedy:  88%|████████▊ | 545/618 [02:01<00:15,  4.86it/s][A
+fold 4 greedy:  89%|████████▊ | 547/618 [02:01<00:12,  5.86it/s][A
+fold 4 greedy:  89%|████████▊ | 548/618 [02:03<00:32,  2.17it/s][A
+fold 4 greedy:  89%|████████▉ | 550/618 [02:03<00:22,  2.98it/s][A
+fold 4 greedy:  89%|████████▉ | 552/618 [02:05<00:30,  2.19it/s][A
+fold 4 greedy:  90%|████████▉ | 554/618 [02:05<00:21,  2.94it/s][A
+fold 4 greedy:  90%|████████▉ | 556/618 [02:05<00:16,  3.82it/s][A
+fold 4 greedy:  90%|█████████ | 558/618 [02:05<00:12,  4.79it/s][A
+fold 4 greedy:  91%|█████████ | 560/618 [02:06<00:09,  5.82it/s][A
+fold 4 greedy:  91%|█████████ | 562/618 [02:07<00:14,  3.80it/s][A
+fold 4 greedy:  91%|█████████▏| 564/618 [02:07<00:11,  4.74it/s][A
+fold 4 greedy:  92%|█████████▏| 566/618 [02:07<00:09,  5.76it/s][A
+fold 4 greedy:  92%|█████████▏| 568/618 [02:07<00:07,  6.75it/s][A
+fold 4 greedy:  92%|█████████▏| 570/618 [02:07<00:06,  7.62it/s][A
+fold 4 greedy:  93%|█████████▎| 572/618 [02:07<00:05,  8.41it/s][A
+fold 4 greedy:  93%|█████████▎| 574/618 [02:08<00:04,  9.05it/s][A
+fold 4 greedy:  93%|█████████▎| 576/618 [02:10<00:19,  2.13it/s][A
+fold 4 greedy:  94%|█████████▎| 578/618 [02:10<00:14,  2.81it/s][A
+fold 4 greedy:  94%|█████████▍| 580/618 [02:11<00:10,  3.64it/s][A
+fold 4 greedy:  94%|█████████▍| 581/618 [02:12<00:19,  1.88it/s][A
+fold 4 greedy:  94%|█████████▍| 582/618 [02:13<00:23,  1.52it/s][A
+fold 4 greedy:  94%|█████████▍| 584/618 [02:14<00:15,  2.23it/s][A
+fold 4 greedy:  95%|█████████▍| 585/618 [02:15<00:22,  1.45it/s][A
+fold 4 greedy:  95%|█████████▍| 587/618 [02:16<00:15,  1.96it/s][A
+fold 4 greedy:  95%|█████████▌| 589/618 [02:16<00:10,  2.75it/s][A
+fold 4 greedy:  96%|█████████▌| 591/618 [02:16<00:07,  3.66it/s][A
+fold 4 greedy:  96%|█████████▌| 593/618 [02:16<00:05,  4.67it/s][A
+fold 4 greedy:  96%|█████████▌| 594/618 [02:16<00:05,  4.57it/s][A
+fold 4 greedy:  96%|█████████▋| 596/618 [02:18<00:09,  2.32it/s][A
+fold 4 greedy:  97%|█████████▋| 598/618 [02:18<00:06,  3.15it/s][A
+fold 4 greedy:  97%|█████████▋| 600/618 [02:18<00:04,  4.09it/s][A
+fold 4 greedy:  97%|█████████▋| 602/618 [02:19<00:04,  3.94it/s][A
+fold 4 greedy:  98%|█████████▊| 604/618 [02:19<00:02,  4.94it/s][A
+fold 4 greedy:  98%|█████████▊| 606/618 [02:19<00:02,  5.96it/s][A
+fold 4 greedy:  98%|█████████▊| 608/618 [02:20<00:01,  6.95it/s][A
+fold 4 greedy:  99%|█████████▊| 610/618 [02:20<00:01,  7.83it/s][A
+fold 4 greedy:  99%|█████████▉| 612/618 [02:20<00:00,  8.54it/s][A
+fold 4 greedy:  99%|█████████▉| 614/618 [02:20<00:00,  9.15it/s][A
+fold 4 greedy: 100%|█████████▉| 616/618 [02:20<00:00,  9.72it/s][A
+fold 4 greedy: 100%|██████████| 618/618 [02:20<00:00, 10.43it/s][Afold 4 greedy: 100%|██████████| 618/618 [02:20<00:00,  4.39it/s]
+100%|██████████| 5/5 [11:58<00:00, 151.46s/it]100%|██████████| 5/5 [11:58<00:00, 143.77s/it]
+[02:29:23-04/12/26]

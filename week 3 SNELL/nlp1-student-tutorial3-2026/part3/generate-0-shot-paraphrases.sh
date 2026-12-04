@@ -7,11 +7,17 @@
 #SBATCH --gpus=1
 
 set -euo pipefail
-source "$(dirname -- "${BASH_SOURCE[0]}")/slurm_env.sh"
+# Slurm runs a copy of this script from its spool folder, so ask Slurm for the original path.
+if [[ -n "${SLURM_JOB_ID:-}" ]]; then
+  SCRIPT_PATH="$(scontrol show job "${SLURM_JOB_ID}" | awk -F= '/ Command=/ {print $2; exit}')"
+else
+  SCRIPT_PATH="${BASH_SOURCE[0]}"
+fi
+source "$(dirname -- "${SCRIPT_PATH}")/slurm_env.sh"
 
 date '+[%H:%M:%S-%d/%m/%y]'
 INSTRUCTION_TYPE="0-shot"
-MODEL_NAME="qwen-0.5b-instruct"
+MODEL_NAME="${BASE_MODEL}"
 FOLD=0
 INPUT_PARAPHRASED_PATH="${PART3_DIR}/data/paraphrases/DipperParaphraser/${FOLD}/paraphrases_for_generation.pkl"
 OUTPUT_PARAPHRASED_PATH="${PART3_DIR}/predictions/paraphrases"

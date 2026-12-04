@@ -33,6 +33,8 @@ class Generation:
             mid = "Qwen/Qwen2.5-0.5B-Instruct"
         elif model_name == "qwen-0.5b-instruct-ft-lora":
             mid = "Qwen/Qwen2.5-0.5B-Instruct"
+        elif model_name in ("qwen3-0.6b", "qwen3-0.6b-ft-lora"):
+            mid = "Qwen/Qwen3-0.6B"
         else:
             raise ValueError(f"Model {model_name} not found")
 
@@ -58,12 +60,15 @@ class Generation:
             {"role": "system", "content": instruction},
             {"role": "user", "content": f"Input: {question}\nAnswer:"},
         ]
+        # Qwen3 thinks by default; turning it off makes the answer letter come first.
+        # The fine-tuning texts use the same empty think block. Other templates ignore the flag.
         t = self.tokenizer.apply_chat_template(
-            messages, add_generation_prompt=True, tokenize=True
+            messages, add_generation_prompt=True, tokenize=True, enable_thinking=False
         )
         if isinstance(t, torch.Tensor):
             t = t.tolist()
-        if isinstance(t, dict):
+        # Transformers 5 returns a BatchEncoding here, which is not a dict subclass.
+        if hasattr(t, "keys") and "input_ids" in t:
             t = t["input_ids"]
         # apply_chat_template may return a nested batch of size 1
         if len(t) > 0 and isinstance(t[0], list):
@@ -186,7 +191,7 @@ if __name__ == "__main__":
     args.add_argument("--fold", type=int, default=None)
     args.add_argument("--instruction_type", type=str, default="0-shot", choices=["0-shot", "few-shot"])
     args.add_argument("--device", type=str, default="cuda")
-    args.add_argument("--model_name", type=str, default="qwen-0.5b-instruct", choices=["qwen-0.5b-instruct", "llama-3b-instruct", "qwen-0.5b-instruct-ft-lora"])
+    args.add_argument("--model_name", type=str, default="qwen-0.5b-instruct", choices=["qwen-0.5b-instruct", "llama-3b-instruct", "qwen-0.5b-instruct-ft-lora", "qwen3-0.6b", "qwen3-0.6b-ft-lora"])
     part3_dir = os.path.dirname(os.path.abspath(__file__))
     args.add_argument("--input_path", type=str, default=os.path.join(part3_dir, "data", "cross_validation_sets.pkl"))
     args.add_argument("--output_path", type=str, default=os.path.join(part3_dir, "predictions"))

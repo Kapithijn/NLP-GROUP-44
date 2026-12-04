@@ -28,6 +28,8 @@ class FineTuning:
             mid = "meta-llama/Llama-3.2-3B-Instruct"
         elif self.model_name == "qwen-0.5b-instruct":
             mid = "Qwen/Qwen2.5-0.5B-Instruct"
+        elif self.model_name == "qwen3-0.6b":
+            mid = "Qwen/Qwen3-0.6B"
         else:
             raise ValueError(f"Model {self.model_name} not found")
 
@@ -64,7 +66,9 @@ class FineTuning:
         save_steps=save_steps,
         logging_steps=logging_steps,
         report_to=report_to, 
-        bf16=self.use_bf16, 
+        bf16=self.use_bf16,
+        # The datasets are tokenized and truncated in train(), so trl must not prepare them again.
+        dataset_kwargs={"skip_prepare_dataset": True},
         disable_tqdm=False)
 
     def _prepare_peft_model(self):
@@ -101,6 +105,7 @@ class FineTuning:
                 example["messages"],
                 tokenize=False,
                 add_generation_prompt=False,
+                enable_thinking=False,  # same prompt format as generate.py
             )
         }
     

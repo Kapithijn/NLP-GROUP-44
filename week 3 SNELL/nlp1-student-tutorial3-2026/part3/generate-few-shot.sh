@@ -7,11 +7,17 @@
 #SBATCH --gpus=1
 
 set -euo pipefail
-source "$(dirname -- "${BASH_SOURCE[0]}")/slurm_env.sh"
+# Slurm runs a copy of this script from its spool folder, so ask Slurm for the original path.
+if [[ -n "${SLURM_JOB_ID:-}" ]]; then
+  SCRIPT_PATH="$(scontrol show job "${SLURM_JOB_ID}" | awk -F= '/ Command=/ {print $2; exit}')"
+else
+  SCRIPT_PATH="${BASH_SOURCE[0]}"
+fi
+source "$(dirname -- "${SCRIPT_PATH}")/slurm_env.sh"
 
 date '+[%H:%M:%S-%d/%m/%y]'
 INSTRUCTION_TYPE="few-shot"
-MODEL_NAME="qwen-0.5b-instruct"
+MODEL_NAME="${BASE_MODEL}"
 INPUT_ID_PATH="${PART3_DIR}/data/cross_validation_sets.pkl"
 OUTPUT_ID_PATH="${PART3_DIR}/predictions"
 

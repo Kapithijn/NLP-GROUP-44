@@ -1,0 +1,7 @@
+[02:24:42-04/12/26]
+Executing python script
+`torch_dtype` is deprecated! Use `dtype` instead!
+fold 0 greedy:   0%|          | 0/13 [00:00<?, ?it/s]You're using a Qwen2TokenizerFast tokenizer. Please note that with a fast tokenizer, using the `__call__` method is faster than using a method to encode the text followed by a call to the `pad` method to get a padded encoding.
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+fold 0 greedy:   8%|▊         | 1/13 [00:00<00:04,  2.63it/s]fold 0 greedy:  23%|██▎       | 3/13 [00:00<00:01,  6.40it/s]fold 0 greedy:  38%|███▊      | 5/13 [00:00<00:00,  8.98it/s]fold 0 greedy:  54%|█████▍    | 7/13 [00:00<00:00, 10.63it/s]fold 0 greedy:  69%|██████▉   | 9/13 [00:00<00:00, 11.33it/s]fold 0 greedy:  85%|████████▍ | 11/13 [00:01<00:00, 11.99it/s]fold 0 greedy: 100%|██████████| 13/13 [00:01<00:00, 12.30it/s]fold 0 greedy: 100%|██████████| 13/13 [00:01<00:00, 10.19it/s]
+[02:25:03-04/12/26]

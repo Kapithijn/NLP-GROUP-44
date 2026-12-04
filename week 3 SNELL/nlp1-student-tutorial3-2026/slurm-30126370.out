@@ -1,0 +1,8 @@
+[02:14:15-04/12/26]
+Starting paraphrasing
+You are using the default legacy behaviour of the <class 'transformers.models.t5.tokenization_t5.T5Tokenizer'>. This is expected, and simply means that the `legacy` (previous) behavior will be used so nothing changes for you. If you want to use the new behaviour, set `legacy=False`. This should only be set if you understand what it means, and thoroughly read the reason why this was added as explained in https://github.com/huggingface/transformers/pull/24565
+`torch_dtype` is deprecated! Use `dtype` instead!
+Fetching 5 files:   0%|          | 0/5 [00:00<?, ?it/s]Fetching 5 files:  20%|██        | 1/5 [00:11<00:45, 11.47s/it]Fetching 5 files:  40%|████      | 2/5 [00:21<00:32, 10.78s/it]Fetching 5 files:  80%|████████  | 4/5 [00:24<00:06,  6.07s/it]Fetching 5 files: 100%|██████████| 5/5 [00:30<00:00,  6.03s/it]
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:15<01:01, 15.42s/it]Loading checkpoint shards:  40%|████      | 2/5 [00:26<00:37, 12.60s/it]Loading checkpoint shards:  60%|██████    | 3/5 [00:37<00:23, 11.87s/it]Loading checkpoint shards:  80%|████████  | 4/5 [00:48<00:11, 11.73s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:57<00:00, 10.78s/it]Loading checkpoint shards: 100%|██████████| 5/5 [00:57<00:00, 11.53s/it]
+kalpeshk2011/dipper-paraphraser-xxl model loaded in 94.11728620529175
+[02:24:07-04/12/26]
